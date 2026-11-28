@@ -34,7 +34,7 @@ Semantic GitHub repo discovery for reusable components. Search, rank, overview, 
 
 #### GitHub Ops
 
-GitHub master repos, bulk ops and safe repo primitives: create a project's master repo with app/site repos as submodules (new or consolidated), bulk topics/visibility/archive/rename, bulk pull/push, exists/list/create/delete.
+GitHub master repos, bulk ops and safe repo primitives: master repos with app/site repos as submodules (new or consolidated), plugin + companion workspace and template repos, bulk topics/visibility/archive/rename, bulk pull/push, exists/list/create/delete.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/GitHub-Ops-Plugin)
 
