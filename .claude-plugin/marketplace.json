@@ -5421,6 +5421,30 @@
         "feedback-form",
         "blockers"
       ]
+    },
+    {
+      "name": "github-ops",
+      "displayName": "GitHub Ops",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/GitHub-Ops-Plugin"
+      },
+      "description": "GitHub master repos, bulk ops and safe repo primitives: create a project's master repo with app/site repos as submodules (new or consolidated), bulk topics/visibility/archive/rename, bulk pull/push, exists/list/create/delete.",
+      "category": "Git & GitHub",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "github",
+        "git-submodules",
+        "master-repo",
+        "bulk-operations",
+        "gh-cli"
+      ]
     }
   ]
 }

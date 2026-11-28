@@ -1,6 +1,6 @@
 # Plugin Categories
 
-224 plugins across 19 categories.
+225 plugins across 19 categories.
 
 | Category | Plugins |
 | --- | ---: |
@@ -18,8 +18,8 @@
 | [Regional](regional.md) | 9 |
 | [Hardware & Maker](hardware-maker.md) | 7 |
 | [QA & Agent Sessions](qa-agent-sessions.md) | 6 |
+| [Git & GitHub](git-github.md) | 4 |
 | [Data Discovery](data-discovery.md) | 3 |
-| [Git & GitHub](git-github.md) | 3 |
 | [Publishing & CMS](publishing-cms.md) | 3 |
 | [Staging](staging.md) | 3 |
 | [Health](health.md) | 2 |

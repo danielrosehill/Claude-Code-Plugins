@@ -1,6 +1,6 @@
 # Git & GitHub
 
-3 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+4 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -28,6 +28,18 @@ Semantic GitHub repo discovery for reusable components. Search, rank, overview, 
 
 ```
 /plugin install github-explorer@danielrosehill
+```
+
+---
+
+#### GitHub Ops
+
+GitHub master repos, bulk ops and safe repo primitives: create a project's master repo with app/site repos as submodules (new or consolidated), bulk topics/visibility/archive/rename, bulk pull/push, exists/list/create/delete.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/GitHub-Ops-Plugin)
+
+```
+/plugin install github-ops@danielrosehill
 ```
 
 ---
