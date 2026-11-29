@@ -4036,9 +4036,9 @@
         "source": "github",
         "repo": "danielrosehill/Noise-Pollution-Analysis"
       },
-      "description": "Document indoor noise pollution and analyse recordings with ffmpeg, sox and aubio: hums, tones, drone, impacts, isolation from background.",
+      "description": "Noise analysis: A/C-weighted metrics, spectra, impacts, charts and PDF reports; compare window open vs closed, isolate hums, detect beat, log samples.",
       "category": "Media Editing",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",

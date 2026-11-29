@@ -142,7 +142,7 @@ Narrated phone video to agent context: transcript with stills inline at marked o
 
 #### Noise Pollution Analysis
 
-Document indoor noise pollution and analyse recordings with ffmpeg, sox and aubio: hums, tones, drone, impacts, isolation from background.
+Noise analysis: A/C-weighted metrics, spectra, impacts, charts and PDF reports; compare window open vs closed, isolate hums, detect beat, log samples.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Noise-Pollution-Analysis)
 
