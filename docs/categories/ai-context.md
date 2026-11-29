@@ -1,6 +1,6 @@
 # AI & Context
 
-23 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+24 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -220,6 +220,18 @@ Builds and maintains a persistent, portable background context layer about the u
 
 ```
 /plugin install personal-context@danielrosehill
+```
+
+---
+
+#### Skill Cherry Picker
+
+Cherry-pick agent skills from other plugins and repos, or gather your own, into your own public or private plugin, with licence checks, attribution and provenance.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Skill-Cherry-Picker)
+
+```
+/plugin install skill-cherry-picker@danielrosehill
 ```
 
 ---

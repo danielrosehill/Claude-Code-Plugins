@@ -5570,6 +5570,30 @@
         "ideation",
         "chat-history"
       ]
+    },
+    {
+      "name": "skill-cherry-picker",
+      "displayName": "Skill Cherry Picker",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Skill-Cherry-Picker"
+      },
+      "description": "Cherry-pick agent skills from other plugins and repos, or gather your own, into your own public or private plugin, with licence checks, attribution and provenance.",
+      "category": "AI & Context",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "skills",
+        "plugins",
+        "vendoring",
+        "licensing",
+        "attribution"
+      ]
     }
   ]
 }
