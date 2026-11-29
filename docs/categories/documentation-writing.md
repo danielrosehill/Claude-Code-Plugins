@@ -1,6 +1,6 @@
 # Documentation & Writing
 
-21 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+22 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -40,6 +40,18 @@ Content writing — draft, proofread, version, publish, style guides, with writi
 
 ```
 /plugin install content-writing@danielrosehill
+```
+
+---
+
+#### Decision Flowcharts
+
+Decision flowcharts from protocols: one YAML spec to themed Typst PDF, SVG, Mermaid and interactive step-through HTML for websites.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Decision-Flowcharts)
+
+```
+/plugin install decision-flowcharts@danielrosehill
 ```
 
 ---
@@ -190,7 +202,7 @@ Manage a resume as JSON Resume schema data and render it with custom Typst templ
 
 #### SOP Writer
 
-Project-scoped authoring tools for Standard Operating Procedures and decision flowcharts. Scaffold from templates, embed Mermaid/D2 diagrams, compile to printable PDFs via Typst, and assemble multi-document binders with TOC and page numbers.
+SOP documents in Typst: scaffold Standard Operating Procedures, compile to printable PDFs, assemble binders with TOC; flowcharts via decision-flowcharts.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-SOP-Writer-Plugin)
 
