@@ -5572,15 +5572,15 @@
       ]
     },
     {
-      "name": "skill-cherry-picker",
-      "displayName": "Skill Cherry Picker",
+      "name": "skill-packaging",
+      "displayName": "Skill Packaging",
       "source": {
         "source": "github",
-        "repo": "danielrosehill/Skill-Cherry-Picker"
+        "repo": "danielrosehill/Skill-Packaging"
       },
-      "description": "Cherry-pick agent skills from other plugins and repos, or gather your own, into your own public or private plugin, with licence checks, attribution and provenance.",
+      "description": "Skill packaging: gather agent skills from other people's plugins and repos, or your own, into your own public or private plugin, with licence checks, attribution and provenance.",
       "category": "AI & Context",
-      "version": "1.1.0",
+      "version": "2.0.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
