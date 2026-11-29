@@ -5546,6 +5546,30 @@
         "bureaucracy",
         "kol-zchut"
       ]
+    },
+    {
+      "name": "skills-pusher",
+      "displayName": "Skills Pusher",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Skills-Pusher"
+      },
+      "description": "Brainstorm new agent skills and plugins: complementary skills for your plugins, skills mined from your chat history, persona/place ideas, wild ideas and MCP combos.",
+      "category": "AI & Context",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "skills",
+        "plugins",
+        "brainstorming",
+        "ideation",
+        "chat-history"
+      ]
     }
   ]
 }

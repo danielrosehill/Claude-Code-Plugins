@@ -1,6 +1,6 @@
 # AI & Context
 
-22 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+23 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -244,6 +244,18 @@ Turn a workflow into a reusable skill, or improve an existing one with what you 
 
 ```
 /plugin install skill-this@danielrosehill
+```
+
+---
+
+#### Skills Pusher
+
+Brainstorm new agent skills and plugins: complementary skills for your plugins, skills mined from your chat history, persona/place ideas, wild ideas and MCP combos.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Skills-Pusher)
+
+```
+/plugin install skills-pusher@danielrosehill
 ```
 
 ---
