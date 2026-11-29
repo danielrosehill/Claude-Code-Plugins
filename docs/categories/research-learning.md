@@ -1,6 +1,6 @@
 # Research & Learning
 
-18 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+19 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -28,6 +28,18 @@ Thin orchestrator for geopolitical forecasting simulations. Scaffolds, runs, bun
 
 ```
 /plugin install geopol-sim@danielrosehill
+```
+
+---
+
+#### Image OSINT — photo time series
+
+Photo time series: align handheld shots, dated grids, analyst annotations and PDF imagery assessments (DISK + LightGlue on Modal).
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Image-OSINT-Plugin)
+
+```
+/plugin install image-osint@danielrosehill
 ```
 
 ---

@@ -6,6 +6,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Added — 2026-11-29
+
+- `image-osint` (Image OSINT — photo time series): register handheld photo series to one view, dated grids, analyst-style annotation, PDF imagery assessments.
+
 - 2026-11-29: `noise-pollution-analysis` 0.3.0: new skills `noise-metrics` (A/C-weighted Leq, Fmax, L10, L90, impacts per minute; uncalibrated dBFS unless a calibration offset is given), `compare-conditions` (delta table and caveats for window open vs closed, before/after), `noise-chart` (level over time, spectrum overlay, condition-effect bars) and `noise-report` (dated PDF, Typst compiled on Modal). Optional user profile file for mic, rooms, calibration offset and Modal profile. Description reworded.
 - 2026-11-29: `claude-marketplace-manager` renamed `marketplace-estate` 1.1.0 (repo danielrosehill/Marketplace-Estate, release v1.1): the `claude-` prefix is reserved and failed `claude plugin validate`. Install `marketplace-estate@danielrosehill` instead.
 - 2026-11-29: new plugin `skills-pusher` 1.1.0 (danielrosehill/Skills-Pusher, releases v1.0, v1.1): brainstorm new skills and plugins. Skills `complementary-skills`, `mine-history` (chat-history digest script), `persona-ideas`, `wild-ideas`; agent `skill-drafter`.

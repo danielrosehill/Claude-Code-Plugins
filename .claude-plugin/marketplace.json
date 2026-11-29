@@ -5315,6 +5315,30 @@
       ],
       "category": "Privacy & Security",
       "displayName": "DeHashed — breach search"
+    },
+    {
+      "name": "image-osint",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Image-OSINT-Plugin"
+      },
+      "description": "Photo time series: align handheld shots, dated grids, analyst annotations and PDF imagery assessments (DISK + LightGlue on Modal).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "osint",
+        "imagery",
+        "change-detection",
+        "annotation",
+        "report"
+      ],
+      "category": "Research & Learning",
+      "displayName": "Image OSINT — photo time series"
     }
   ]
 }
