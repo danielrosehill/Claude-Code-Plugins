@@ -190,7 +190,7 @@ Scaffold new LLM Council projects from existing templates (Template, Grounded, D
 
 #### Marketplace Estate
 
-Run several plugin marketplaces as one estate: one registry, status, alignment audit, GitHub version-drift checks, moving plugins between marketplaces, registering new ones, and dated estate snapshots.
+Run several Claude Code plugin marketplaces as one estate: registry, status, alignment audit, version drift, moves, snapshots with activity signals and a Sheet export, and merge proposals reviewed in a form.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Marketplace-Estate)
 

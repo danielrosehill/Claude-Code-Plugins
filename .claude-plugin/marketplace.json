@@ -5225,9 +5225,9 @@
         "source": "github",
         "repo": "danielrosehill/Marketplace-Estate"
       },
-      "description": "Run several plugin marketplaces as one estate: one registry, status, alignment audit, GitHub version-drift checks, moving plugins between marketplaces, registering new ones, and dated estate snapshots.",
+      "description": "Run several Claude Code plugin marketplaces as one estate: registry, status, alignment audit, version drift, moves, snapshots with activity signals and a Sheet export, and merge proposals reviewed in a form.",
       "category": "AI & Context",
-      "version": "1.1.0",
+      "version": "1.3.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
