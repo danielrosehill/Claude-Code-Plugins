@@ -646,9 +646,9 @@
         "source": "github",
         "repo": "danielrosehill/Transcription-Pipeline"
       },
-      "description": "Transcription in stages: collect (local, Drive, S3, URL), preprocess (EQ, denoise, silence trim), transcribe (OpenRouter/Gemini Flash, AssemblyAI, Gemini, local Whisper/Parakeet), clean, label speakers, reshape (spec, minutes, to-do, blog, 206 bundled text-transformation prompts), Typst PDF, save. Batch mode runs several files concurrently. Preferences in a plain file.",
+      "description": "Transcription in stages: collect (local, Drive, S3, URL), preprocess (EQ, denoise, silence trim), transcribe (OpenRouter/Gemini Flash, AssemblyAI, Gemini, local Whisper/Parakeet), clean, label speakers, reshape (spec, minutes, to-do, blog, 206 prompts via text-transformations), Typst PDF, save. Batch mode runs several files concurrently. Preferences in a plain file.",
       "category": "Media Editing",
-      "version": "3.3.0",
+      "version": "3.4.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -664,6 +664,31 @@
         "openrouter",
         "whisper",
         "diarization"
+      ]
+    },
+    {
+      "name": "text-transformations",
+      "displayName": "Text Transformations",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Text-Transformations"
+      },
+      "description": "206 text-transformation prompts: dictation or any text to email, minutes, SOP, cover letter, JSON/CSV/YAML/.ics, tone shifts, Hebrew, novelty styles. Search an index, apply one prompt.",
+      "category": "Documentation & Writing",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "text",
+        "transformation",
+        "prompts",
+        "rewrite",
+        "dictation",
+        "transcripts"
       ]
     },
     {

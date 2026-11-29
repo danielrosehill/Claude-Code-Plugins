@@ -1,6 +1,6 @@
 # Plugin Categories
 
-227 plugins across 19 categories.
+228 plugins across 19 categories.
 
 | Category | Plugins |
 | --- | ---: |
@@ -8,7 +8,7 @@
 | [Media Editing](media-editing.md) | 23 |
 | [Personal Productivity](personal-productivity.md) | 23 |
 | [AI & Context](ai-context.md) | 22 |
-| [Documentation & Writing](documentation-writing.md) | 20 |
+| [Documentation & Writing](documentation-writing.md) | 21 |
 | [Research & Learning](research-learning.md) | 18 |
 | [Repo Scaffolding & Retrofitting](repo-scaffolding-retrofitting.md) | 15 |
 | [Network & Smart Home](network-smart-home.md) | 11 |

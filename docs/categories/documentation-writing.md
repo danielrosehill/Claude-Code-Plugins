@@ -1,6 +1,6 @@
 # Documentation & Writing
 
-20 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+21 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -208,6 +208,18 @@ Technical documentation — READMEs, reference docs, changelogs, environment doc
 
 ```
 /plugin install technical-docs@danielrosehill
+```
+
+---
+
+#### Text Transformations
+
+206 text-transformation prompts: dictation or any text to email, minutes, SOP, cover letter, JSON/CSV/YAML/.ics, tone shifts, Hebrew, novelty styles. Search an index, apply one prompt.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Text-Transformations)
+
+```
+/plugin install text-transformations@danielrosehill
 ```
 
 ---
