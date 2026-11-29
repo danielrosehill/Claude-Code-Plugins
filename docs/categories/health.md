@@ -1,6 +1,6 @@
 # Health
 
-2 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+3 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -28,6 +28,18 @@ Unofficial Guava Health API client: log meds, symptoms and readings, review data
 
 ```
 /plugin install guava-health@danielrosehill
+```
+
+---
+
+#### SPD Helper
+
+Sensory processing support: resources, PubMed studies, OTs and other practitioners, a curated best-of list. Non-judgmental, with or without a diagnosis (ADHD, autism, other).
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/SPD-Helper)
+
+```
+/plugin install spd-helper@danielrosehill
 ```
 
 ---

@@ -24,7 +24,7 @@ A comprehensive marketplace of Claude Code plugins for developers, system admini
 
 ## Available Plugins
 
-**225 plugins across 19 categories.** Browse a category below, then install any plugin with:
+**226 plugins across 19 categories.** Browse a category below, then install any plugin with:
 
 ```bash
 /plugin install <plugin-name>@danielrosehill
@@ -48,9 +48,9 @@ A comprehensive marketplace of Claude Code plugins for developers, system admini
 | **[QA & Agent Sessions](docs/categories/qa-agent-sessions.md)** | 6 | `agent-browsers`, `agent-deconfliction`, `ai-eval`, `multisession`, `passive-aggressive-pa`, `rudder` |
 | **[Git & GitHub](docs/categories/git-github.md)** | 4 | `gist-writer`, `github-explorer`, `github-ops`, `start-here` |
 | **[Data Discovery](docs/categories/data-discovery.md)** | 3 | `browser-data-capture`, `local-web-capture`, `site-skill-builder` |
+| **[Health](docs/categories/health.md)** | 3 | `family-systems-context`, `guava-health`, `spd-helper` |
 | **[Publishing & CMS](docs/categories/publishing-cms.md)** | 3 | `buttondown-mgmt`, `kdp-publishing`, `long-form-content` |
 | **[Staging](docs/categories/staging.md)** | 3 | `career`, `resource-list-builder`, `smart-home` |
-| **[Health](docs/categories/health.md)** | 2 | `family-systems-context`, `guava-health` |
 
 Full descriptions and per-plugin install commands live on each category page — see the [category index](docs/categories/README.md).
 

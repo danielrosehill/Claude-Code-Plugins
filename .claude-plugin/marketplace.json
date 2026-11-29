@@ -5445,6 +5445,32 @@
         "bulk-operations",
         "gh-cli"
       ]
+    },
+    {
+      "name": "spd-helper",
+      "displayName": "SPD Helper",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/SPD-Helper"
+      },
+      "description": "Sensory processing support: resources, PubMed studies, OTs and other practitioners, a curated best-of list. Non-judgmental, with or without a diagnosis (ADHD, autism, other).",
+      "category": "Health",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "sensory-processing",
+        "spd",
+        "adhd",
+        "autism",
+        "misophonia",
+        "occupational-therapy",
+        "pubmed"
+      ]
     }
   ]
 }

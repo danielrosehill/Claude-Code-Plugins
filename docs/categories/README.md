@@ -1,6 +1,6 @@
 # Plugin Categories
 
-225 plugins across 19 categories.
+226 plugins across 19 categories.
 
 | Category | Plugins |
 | --- | ---: |
@@ -20,8 +20,8 @@
 | [QA & Agent Sessions](qa-agent-sessions.md) | 6 |
 | [Git & GitHub](git-github.md) | 4 |
 | [Data Discovery](data-discovery.md) | 3 |
+| [Health](health.md) | 3 |
 | [Publishing & CMS](publishing-cms.md) | 3 |
 | [Staging](staging.md) | 3 |
-| [Health](health.md) | 2 |
 
 [Back to the marketplace README](../../README.md)
