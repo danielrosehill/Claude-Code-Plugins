@@ -121,7 +121,7 @@ You can install multiple plugins by repeating the installation command for each 
 ### Personal Productivity Setup
 ```bash
 /plugin install filesystem-organiser@danielrosehill
-/plugin install personal-planning@danielrosehill
+/plugin install diary-planner@danielrosehill
 /plugin install schedule-manager@danielrosehill
 /plugin install budgeting@danielrosehill
 ```
