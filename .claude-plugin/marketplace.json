@@ -8,7 +8,7 @@
   },
   "metadata": {
     "description": "A consolidated collection of Claude Code plugins for workflows across research, media, sysadmin, personal planning, dev tools, and more. Each plugin bundles primitives + a provisioning skill for domain-specific workspaces.",
-    "version": "2.1.1"
+    "version": "2.1.2"
   },
   "plugins": [
     {
@@ -5291,6 +5291,30 @@
         "meta-prompts",
         "llm"
       ]
+    },
+    {
+      "name": "dehashed",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/DeHashed-Plugin"
+      },
+      "description": "DeHashed v2 API: exact-match breach search for emails, usernames, domains and phones, plus k-anonymity password checks. Needs DEHASHED_API_KEY.",
+      "version": "1.1.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "dehashed",
+        "breach",
+        "osint",
+        "privacy",
+        "security"
+      ],
+      "category": "Privacy & Security",
+      "displayName": "DeHashed — breach search"
     }
   ]
 }

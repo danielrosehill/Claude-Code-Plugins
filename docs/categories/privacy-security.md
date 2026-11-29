@@ -1,6 +1,6 @@
 # Privacy & Security
 
-10 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+11 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -16,6 +16,18 @@ Meta-plugin for per-project activation of dormant plugins and MCP servers from a
 
 ```
 /plugin install plugin-vault@danielrosehill
+```
+
+---
+
+#### DeHashed — breach search
+
+DeHashed v2 API: exact-match breach search for emails, usernames, domains and phones, plus k-anonymity password checks. Needs DEHASHED_API_KEY.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/DeHashed-Plugin)
+
+```
+/plugin install dehashed@danielrosehill
 ```
 
 ---

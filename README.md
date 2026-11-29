@@ -24,7 +24,7 @@ A comprehensive marketplace of Claude Code plugins for developers, system admini
 
 ## Available Plugins
 
-**218 plugins across 19 categories.** Browse a category below, then install any plugin with:
+**219 plugins across 19 categories.** Browse a category below, then install any plugin with:
 
 ```bash
 /plugin install <plugin-name>@danielrosehill
@@ -39,7 +39,7 @@ A comprehensive marketplace of Claude Code plugins for developers, system admini
 | **[Personal Productivity](docs/categories/personal-productivity.md)** | 20 | `agent-exchange`, `brainstorm`, `budgeting`, `business-idea-eval`, `decision-evaluation-framework`, `declutter-genie`, `diary-planner`, … (13 more) |
 | **[Research & Learning](docs/categories/research-learning.md)** | 18 | `air-quality-toolkit`, `geopol-sim`, `israel-gis`, `israel-osint`, `jewish-texts-reference`, `jewish-utilities`, `knowledge-documentation`, … (11 more) |
 | **[Repo Scaffolding & Retrofitting](docs/categories/repo-scaffolding-retrofitting.md)** | 13 | `agent-ready-website`, `agentic-dev-workflows`, `dev-tools`, `favorite-plugins-installers`, `flow-control`, `kaizen`, `license-populator`, … (6 more) |
-| **[Privacy & Security](docs/categories/privacy-security.md)** | 10 | `digital-evidence`, `gpg-ops`, `hardware-auth-keys`, `network-forensics`, `obfuscation-tools`, `plugin-vault`, `pseudospam-filter`, … (3 more) |
+| **[Privacy & Security](docs/categories/privacy-security.md)** | 11 | `dehashed`, `digital-evidence`, `gpg-ops`, `hardware-auth-keys`, `network-forensics`, `obfuscation-tools`, `plugin-vault`, `pseudospam-filter`, … (3 more) |
 | **[Regional](docs/categories/regional.md)** | 10 | `ikea-israel`, `israel-agent-skills`, `israel-foi`, `israel-open-data`, `israel-opening-hours`, `israel-post`, `maccabi-online-skills`, … (3 more) |
 | **[Data & Datasets](docs/categories/data-datasets.md)** | 8 | `data-annotation`, `data-transformations`, `data-utils`, `data-visualisation-and-publishing`, `hf-publisher-tools`, `synthetic-data`, … (2 more) |
 | **[Network & Smart Home](docs/categories/network-smart-home.md)** | 8 | `adb-ops`, `cf-domain-reg-ops`, `home-assistant-mgmt`, `home-audio`, `mqtt-observability`, `network-playbook`, `tasker-adb`, `zigbee-home-maintenance` |
