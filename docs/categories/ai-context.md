@@ -1,6 +1,6 @@
 # AI & Context
 
-24 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+25 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -76,6 +76,18 @@ Import a ChatGPT conversation into local files via the browser. Captures the ful
 
 ```
 /plugin install chatgpt-importer@danielrosehill
+```
+
+---
+
+#### Claude Marketplace Manager
+
+Run several plugin marketplaces as one estate: one registry, status, alignment audit, GitHub version-drift checks, moving plugins between marketplaces, registering new ones, and dated estate snapshots.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Marketplace-Manager-Plugin)
+
+```
+/plugin install claude-marketplace-manager@danielrosehill
 ```
 
 ---

@@ -24,7 +24,7 @@ A comprehensive marketplace of Claude Code plugins for developers, system admini
 
 ## Available Plugins
 
-**231 plugins across 19 categories.** Browse a category below, then install any plugin with:
+**232 plugins across 19 categories.** Browse a category below, then install any plugin with:
 
 ```bash
 /plugin install <plugin-name>@danielrosehill
@@ -33,7 +33,7 @@ A comprehensive marketplace of Claude Code plugins for developers, system admini
 | Category | Plugins | Contents |
 | --- | ---: | --- |
 | **[Linux Sysadmin](docs/categories/linux-sysadmin.md)** | 28 | `backup-planner`, `batch-optical-archivist`, `conda-manager`, `copyq-scripting`, `debugging`, `device-sync`, `docker-manager`, … (21 more) |
-| **[AI & Context](docs/categories/ai-context.md)** | 24 | `ai-engineering`, `ai-model-research`, `ai-studio-builder`, `batch-inference`, `chatgpt-agent-builder`, `chatgpt-importer`, `context-mgmt`, … (17 more) |
+| **[AI & Context](docs/categories/ai-context.md)** | 25 | `ai-engineering`, `ai-model-research`, `ai-studio-builder`, `batch-inference`, `chatgpt-agent-builder`, `chatgpt-importer`, … (19 more) |
 | **[Media Editing](docs/categories/media-editing.md)** | 23 | `ai-video-producer`, `audio-production`, `audio-voice-id`, `avp-music-video`, `background-removal`, `gimp`, `google-photos`, … (16 more) |
 | **[Personal Productivity](docs/categories/personal-productivity.md)** | 23 | `agent-exchange`, `aliexpress-israel-skills`, `brainstorm`, `budgeting`, `business-idea-eval`, `daniel-rosehill`, … (17 more) |
 | **[Documentation & Writing](docs/categories/documentation-writing.md)** | 22 | `ai-attribution`, `comparison-artifacts`, `content-writing`, `decision-flowcharts`, `dev-project-docs`, `document-nudge`, … (16 more) |

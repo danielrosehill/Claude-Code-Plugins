@@ -5594,6 +5594,29 @@
         "licensing",
         "attribution"
       ]
+    },
+    {
+      "name": "claude-marketplace-manager",
+      "displayName": "Claude Marketplace Manager",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Claude-Marketplace-Manager-Plugin"
+      },
+      "description": "Run several plugin marketplaces as one estate: one registry, status, alignment audit, GitHub version-drift checks, moving plugins between marketplaces, registering new ones, and dated estate snapshots.",
+      "category": "AI & Context",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "marketplace",
+        "plugin-management",
+        "audit",
+        "version-drift"
+      ]
     }
   ]
 }
