@@ -1,6 +1,6 @@
 # Documentation & Writing
 
-22 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+21 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -64,18 +64,6 @@ Debug retrospectives, decision logs and lean plans in the repo: internal docs fo
 
 ```
 /plugin install dev-project-docs@danielrosehill
-```
-
----
-
-#### Document Nudge
-
-Nudges Claude to document decisions, todos, sprints, and handovers into a structured planning/ tree by default — without being asked each turn. Ships a home-level CLAUDE.md snippet plus /nudge-install and /nudge-scaffold slash commands.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Document-Nudge)
-
-```
-/plugin install document-nudge@danielrosehill
 ```
 
 ---

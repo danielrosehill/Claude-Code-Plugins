@@ -1,6 +1,6 @@
 # Network & Smart Home
 
-11 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+8 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -28,30 +28,6 @@ Cloudflare domains: search, buy, audit; CSV, expiry PDF, calendar reminders, WHO
 
 ```
 /plugin install cf-domain-reg-ops@danielrosehill
-```
-
----
-
-#### HA Alarmo
-
-Alarmo alarm for HA: sensors, sirens, users, arm
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/HA-Alarmo-Plugin)
-
-```
-/plugin install ha-alarmo@danielrosehill
-```
-
----
-
-#### HA Device Metadata
-
-HA device inventory: install, auto-scan, fill metadata
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/HA-Device-Metadata-Plugin)
-
-```
-/plugin install ha-device-metadata@danielrosehill
 ```
 
 ---
@@ -88,18 +64,6 @@ Observe and interact with an MQTT broker — monitor all payloads, watch a speci
 
 ```
 /plugin install mqtt-observability@danielrosehill
-```
-
----
-
-#### Network CUPS
-
-Print and scan on a local network: discover printers, keep a registry, add driverless CUPS queues, typeset Typst printouts, scan over eSCL, and share it all from one server.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/LAN-Print-Scan-Plugin)
-
-```
-/plugin install lan-print-scan@danielrosehill
 ```
 
 ---

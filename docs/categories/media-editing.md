@@ -1,6 +1,6 @@
 # Media Editing
 
-23 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+22 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -52,18 +52,6 @@ Audio → branded music video (avp): waveform, logo, karaoke. Install audio-visu
 
 ```
 /plugin install avp-music-video@danielrosehill
-```
-
----
-
-#### Background Removal
-
-Remove image backgrounds via rembg — single-pass, two-pass cleanup, batch mode, and KDE Dolphin right-click integration.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Background-Removal-Plugin)
-
-```
-/plugin install background-removal@danielrosehill
 ```
 
 ---

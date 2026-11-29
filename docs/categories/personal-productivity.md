@@ -1,6 +1,6 @@
 # Personal Productivity
 
-23 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+20 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -16,18 +16,6 @@ Two-way file exchange between you and Claude: from-human/ and from-agent/ folder
 
 ```
 /plugin install agent-exchange@danielrosehill
-```
-
----
-
-#### AliExpress Israel Skills
-
-AliExpress shopping skills for Israel-based buyers — honest deep search that resolves true SKU prices behind anchored and bundle cards, fast-delivery-to-Israel filter, locale preference with drift guard (default EN/USD), Choice-first search, Israeli-reviews filter, landed cost, findings export (JSON/Markdown/PDF) and the $75 de-minimis across listings and cart.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Aliexpress-Israel-Skills)
-
-```
-/plugin install aliexpress-israel-skills@danielrosehill
 ```
 
 ---
@@ -64,18 +52,6 @@ Evaluate, refine, and develop business ideas through structured lenses — VC re
 
 ```
 /plugin install business-idea-eval@danielrosehill
-```
-
----
-
-#### Daniel Rosehill — Profiles & Work
-
-Jump to Daniel Rosehill's public work from Claude Code — profiles (LinkedIn, X, GitHub, YouTube, npm, Kaggle, DeviantArt, Pexels), blog, Hugging Face, public repos by recency/stars/A–Z, bio, resume download, and contact/newsletter pages. Also refreshes this marketplace's local cache. A directory of one person's published output, not personal configuration.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Daniel-Rosehill-Claude-Plugin)
-
-```
-/plugin install daniel-rosehill@danielrosehill
 ```
 
 ---
@@ -196,18 +172,6 @@ Matrix chat from an agent: install Element and the matrix-commander CLI, log in 
 
 ```
 /plugin install matrix-client@danielrosehill
-```
-
----
-
-#### Personal Planning
-
-Personal life planning — log entries, review progress, set goals, with diary/health/family/house-search/preparedness/personal-dev/inbox variants.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Personal-Planning-Plugin)
-
-```
-/plugin install personal-planning@danielrosehill
 ```
 
 ---

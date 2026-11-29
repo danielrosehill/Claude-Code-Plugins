@@ -1,6 +1,6 @@
 # Repo Scaffolding & Retrofitting
 
-15 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+13 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -28,18 +28,6 @@ Agent dev workflows: voice notes, screenshots, UI review. Any platform: steer wo
 
 ```
 /plugin install agentic-dev-workflows@danielrosehill
-```
-
----
-
-#### Dev Debugger
-
-Bug-ticket workflow for development repos — capture bugs into planning/bugs/, dispatch specialist remediation agents (reproducer, diagnoser, patcher, fix-documenter), document fixes, and ship releases.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/dev-debugger-plugin)
-
-```
-/plugin install dev-debugger@danielrosehill
 ```
 
 ---
@@ -136,18 +124,6 @@ Component-level review of a project's technology stack, not its code — records
 
 ```
 /plugin install stack-evaluator@danielrosehill
-```
-
----
-
-#### Task Queuer
-
-Repo-based task queueing system with categorisation and prioritisation. Scaffolds a planning/ folder, logs tasks (single, batch list, or voice-transcribed), buckets them by category, and hands prioritised work off to the repo's orchestration agent.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Task-Queuer-Plugin)
-
-```
-/plugin install task-queuer@danielrosehill
 ```
 
 ---

@@ -1,6 +1,6 @@
 # AI & Context
 
-26 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+25 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -268,18 +268,6 @@ Skill packaging: gather agent skills from other people's plugins and repos, or y
 
 ```
 /plugin install skill-packaging@danielrosehill
-```
-
----
-
-#### Skill-This
-
-Turn a workflow into a reusable skill, or improve an existing one with what you just learned, and publish it.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Skill-This)
-
-```
-/plugin install skill-this@danielrosehill
 ```
 
 ---

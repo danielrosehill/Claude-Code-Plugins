@@ -1,6 +1,6 @@
 # Marketing & Shopping
 
-9 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+7 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -56,18 +56,6 @@ Freight volume arithmetic from a product's external dimensions — retrieves and
 
 ---
 
-#### Grainger
-
-Grainger.com (US industrial MRO) product research — typeahead and category discovery from a script, price and spec verification from the signed-in browser. Encodes the mapped /ta/v3, /tap/v2 and __PRELOADED_STATE__ surfaces, the facet grammar that filters a category, per-branch stock counts across ~325 branches, and the three distinct ways Grainger refuses a request while returning HTTP 200.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Grainger-Plugin)
-
-```
-/plugin install grainger@danielrosehill
-```
-
----
-
 #### PR & Media Work
 
 PR and media monitoring — scan coverage, summarize press, draft responses, comms strategy, with monitoring/response/strategy variants.
@@ -100,18 +88,6 @@ Region-specific consumer shopping primitives — find products, compare local ve
 
 ```
 /plugin install shopping@danielrosehill
-```
-
----
-
-#### Sweetwater
-
-Sweetwater (sweetwater.com) marketplace research — price, stock, item ID, Certified Open Box and Gear Exchange offers read from Exa's cache because live pages sit behind a HUMAN/PerimeterX wall, with parsers for its spaced price markup, financing traps and discontinued pages, and cache-age warnings on every figure.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Sweetwater-Plugin)
-
-```
-/plugin install sweetwater@danielrosehill
 ```
 
 ---
