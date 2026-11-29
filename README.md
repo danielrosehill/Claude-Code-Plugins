@@ -24,7 +24,7 @@ A comprehensive marketplace of Claude Code plugins for developers, system admini
 
 ## Available Plugins
 
-**232 plugins across 19 categories.** Browse a category below, then install any plugin with:
+**234 plugins across 19 categories.** Browse a category below, then install any plugin with:
 
 ```bash
 /plugin install <plugin-name>@danielrosehill
@@ -33,16 +33,16 @@ A comprehensive marketplace of Claude Code plugins for developers, system admini
 | Category | Plugins | Contents |
 | --- | ---: | --- |
 | **[Linux Sysadmin](docs/categories/linux-sysadmin.md)** | 28 | `backup-planner`, `batch-optical-archivist`, `conda-manager`, `copyq-scripting`, `debugging`, `device-sync`, `docker-manager`, … (21 more) |
-| **[AI & Context](docs/categories/ai-context.md)** | 25 | `ai-engineering`, `ai-model-research`, `ai-studio-builder`, `batch-inference`, `chatgpt-agent-builder`, `chatgpt-importer`, … (19 more) |
+| **[AI & Context](docs/categories/ai-context.md)** | 26 | `ai-engineering`, `ai-model-research`, `ai-studio-builder`, `batch-inference`, `chatgpt-agent-builder`, `chatgpt-importer`, … (20 more) |
 | **[Media Editing](docs/categories/media-editing.md)** | 23 | `ai-video-producer`, `audio-production`, `audio-voice-id`, `avp-music-video`, `background-removal`, `gimp`, `google-photos`, … (16 more) |
 | **[Personal Productivity](docs/categories/personal-productivity.md)** | 23 | `agent-exchange`, `aliexpress-israel-skills`, `brainstorm`, `budgeting`, `business-idea-eval`, `daniel-rosehill`, … (17 more) |
 | **[Documentation & Writing](docs/categories/documentation-writing.md)** | 22 | `ai-attribution`, `comparison-artifacts`, `content-writing`, `decision-flowcharts`, `dev-project-docs`, `document-nudge`, … (16 more) |
 | **[Research & Learning](docs/categories/research-learning.md)** | 18 | `air-quality-toolkit`, `geopol-sim`, `israel-gis`, `israel-osint`, `jewish-texts-reference`, `jewish-utilities`, `knowledge-documentation`, … (11 more) |
 | **[Repo Scaffolding & Retrofitting](docs/categories/repo-scaffolding-retrofitting.md)** | 15 | `agent-ready-website`, `agentic-dev-workflows`, `dev-debugger`, `dev-tools`, `favorite-plugins-installers`, `flow-control`, `kaizen`, … (8 more) |
 | **[Network & Smart Home](docs/categories/network-smart-home.md)** | 11 | `adb-ops`, `cf-domain-reg-ops`, `ha-alarmo`, `ha-device-metadata`, `home-assistant-mgmt`, `home-audio`, `lan-print-scan`, `mqtt-observability`, … (3 more) |
+| **[Data & Datasets](docs/categories/data-datasets.md)** | 10 | `data-analyst`, `data-annotation`, `data-transformations`, `data-visualisation-and-publishing`, `data-wrangler`, `hf-publisher-tools`, `hf3d`, … (3 more) |
 | **[Privacy & Security](docs/categories/privacy-security.md)** | 10 | `digital-evidence`, `gpg-ops`, `hardware-auth-keys`, `network-forensics`, `obfuscation-tools`, `plugin-vault`, `pseudospam-filter`, … (3 more) |
 | **[Regional](docs/categories/regional.md)** | 10 | `ikea-israel`, `israel-agent-skills`, `israel-foi`, `israel-open-data`, `israel-opening-hours`, `israel-post`, `maccabi-online-skills`, … (3 more) |
-| **[Data & Datasets](docs/categories/data-datasets.md)** | 9 | `data-analyst`, `data-annotation`, `data-visualisation-and-publishing`, `data-wrangler`, `hf-publisher-tools`, `hf3d`, `synthetic-data`, … (2 more) |
 | **[Marketing & Shopping](docs/categories/marketing-shopping.md)** | 9 | `aliexpress-shopper`, `amazon`, `bh-photo`, `freight-vol-calculator`, `grainger`, `pr-media-work`, `procurement-tools`, `shopping`, `sweetwater` |
 | **[Hardware & Maker](docs/categories/hardware-maker.md)** | 7 | `bios-tuning`, `hardware-spec-assembly`, `imagemeter`, `label-printer`, `macro-deck`, `nfc-ops`, `obd-diagnostics` |
 | **[QA & Agent Sessions](docs/categories/qa-agent-sessions.md)** | 6 | `agent-browsers`, `agent-deconfliction`, `ai-eval`, `multisession`, `passive-aggressive-pa`, `rudder` |

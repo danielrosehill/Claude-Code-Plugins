@@ -1,6 +1,6 @@
 # AI & Context
 
-25 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+26 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -232,6 +232,18 @@ Builds and maintains a persistent, portable background context layer about the u
 
 ```
 /plugin install personal-context@danielrosehill
+```
+
+---
+
+#### Prompt Engineering Library
+
+71 prompt-engineering system prompts (generate, edit, analyse, format) and 10 snippets, with skills to improve and assemble prompts.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Prompt-Engineering-Library)
+
+```
+/plugin install prompt-engineering-library@danielrosehill
 ```
 
 ---

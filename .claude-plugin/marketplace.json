@@ -132,7 +132,7 @@
       },
       "description": "Prompt engineering — craft, eval, catalog, version, search prompts, with library/factory variants.",
       "category": "AI & Context",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -646,9 +646,9 @@
         "source": "github",
         "repo": "danielrosehill/Transcription-Pipeline"
       },
-      "description": "Transcription in stages: collect (local, Drive, S3, URL), preprocess (EQ, denoise, silence trim), transcribe (OpenRouter/Gemini Flash, AssemblyAI, Gemini, local Whisper/Parakeet), clean, label speakers, reshape (spec, minutes, to-do, blog, 206 prompts via text-transformations), Typst PDF, save. Batch mode runs several files concurrently. Preferences in a plain file.",
+      "description": "Transcription in stages: collect (local, Drive, S3, URL), preprocess (EQ, denoise, silence trim), transcribe (OpenRouter/Gemini Flash, AssemblyAI, Gemini, local Whisper/Parakeet), clean, label speakers, reshape (spec, minutes, to-do, blog, 275 prompts via text-transformations), Typst PDF, save. Batch mode runs several files concurrently. Preferences in a plain file.",
       "category": "Media Editing",
-      "version": "3.4.0",
+      "version": "3.4.1",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -673,9 +673,9 @@
         "source": "github",
         "repo": "danielrosehill/Text-Transformations"
       },
-      "description": "206 text-transformation prompts: dictation or any text to email, minutes, SOP, cover letter, JSON/CSV/YAML/.ics, tone shifts, Hebrew, novelty styles. Search an index, apply one prompt.",
+      "description": "275 text-transformation prompts in 15 categories: dictation or any text to email, minutes, SOP, JSON/CSV/.ics, tone shifts, extraction, Hebrew, novelty. Search an index, apply one prompt.",
       "category": "Documentation & Writing",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -2551,7 +2551,7 @@
       },
       "description": "Rewrite text in deliberately ridiculous styles — Shakespearean, medieval, archaic, chaos-case, over-salesy, platitude-stuffed, pseudobot, plus length transforms (elongate / truncate). Nine no-config skills for stylistic mischief.",
       "category": "Documentation & Writing",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -5616,6 +5616,57 @@
         "plugin-management",
         "audit",
         "version-drift"
+      ]
+    },
+    {
+      "name": "data-transformations",
+      "displayName": "Data Transformations",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Data-Transformations"
+      },
+      "description": "30 data-transformation prompts (CSV/JSON/SQL conversion, analysis, extraction, schema design, visualisation) applied to any data or file.",
+      "category": "Data & Datasets",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "data-transformation",
+        "prompts",
+        "csv",
+        "json",
+        "sql",
+        "data-extraction",
+        "schema"
+      ]
+    },
+    {
+      "name": "prompt-engineering-library",
+      "displayName": "Prompt Engineering Library",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Prompt-Engineering-Library"
+      },
+      "description": "71 prompt-engineering system prompts (generate, edit, analyse, format) and 10 snippets, with skills to improve and assemble prompts.",
+      "category": "AI & Context",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "prompt-engineering",
+        "system-prompts",
+        "prompt-library",
+        "prompt-snippets",
+        "meta-prompts",
+        "llm"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 # Data & Datasets
 
-9 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+10 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -40,6 +40,18 @@ General-purpose data labelling and annotation: design annotation schemas, set up
 
 ```
 /plugin install data-annotation@danielrosehill
+```
+
+---
+
+#### Data Transformations
+
+30 data-transformation prompts (CSV/JSON/SQL conversion, analysis, extraction, schema design, visualisation) applied to any data or file.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Data-Transformations)
+
+```
+/plugin install data-transformations@danielrosehill
 ```
 
 ---
