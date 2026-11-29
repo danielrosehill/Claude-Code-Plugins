@@ -1,6 +1,6 @@
 # Regional
 
-9 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+10 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -100,6 +100,18 @@ Cancel Israeli service subscriptions (ניתוק) through netek.co.il — mobile
 
 ```
 /plugin install netek-disconnect@danielrosehill
+```
+
+---
+
+#### Oleh-Kit
+
+Hebrew bureaucracy for olim: official Hebrew PDFs (pension, tax, bank, Bituach Leumi) to English PDFs saved beside the original, Kol Zchut rights explained in English, verified olim resources, and setup for the Israeli skills that matter after aliyah.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Oleh-Kit)
+
+```
+/plugin install oleh-kit@danielrosehill
 ```
 
 ---
