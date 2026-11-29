@@ -6,6 +6,7 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+- 2026-11-29: `claude-marketplace-manager` renamed `marketplace-estate` 1.1.0 (repo danielrosehill/Marketplace-Estate, release v1.1): the `claude-` prefix is reserved and failed `claude plugin validate`. Install `marketplace-estate@danielrosehill` instead.
 - 2026-11-29: new plugin `skills-pusher` 1.1.0 (danielrosehill/Skills-Pusher, releases v1.0, v1.1): brainstorm new skills and plugins. Skills `complementary-skills`, `mine-history` (chat-history digest script), `persona-ideas`, `wild-ideas`; agent `skill-drafter`.
 - 2026-11-29: new plugin `skill-packaging` 2.0.0 (danielrosehill/Skill-Packaging, releases v1.0, v1.1, v2.0): package others' or your own skills into your own public or private plugin with licence verdicts, attribution and pinned provenance. Skills `setup`, `find-skills`, `cherry-pick`, `gather-own`, `upstream-check`. Listed briefly the same day as `skill-cherry-picker` (renamed in v2.0; the old repo URL redirects).
 - 2026-11-29: `public-private-overlay` 1.1.0: user-chosen data pattern in `~/.config/plugin-data.env` (overlay, xdg, anthropic, custom), `userConfig` `data_dir`, new skill `data-pattern`.

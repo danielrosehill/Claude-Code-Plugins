@@ -80,18 +80,6 @@ Import a ChatGPT conversation into local files via the browser. Captures the ful
 
 ---
 
-#### Claude Marketplace Manager
-
-Run several plugin marketplaces as one estate: one registry, status, alignment audit, GitHub version-drift checks, moving plugins between marketplaces, registering new ones, and dated estate snapshots.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Marketplace-Manager-Plugin)
-
-```
-/plugin install claude-marketplace-manager@danielrosehill
-```
-
----
-
 #### Claude User Memory
 
 Backend-agnostic persistent user memory for Claude Code. Ships a save/recall/commit contract with personal/work context routing; defaults to the `memory` upstream on an MCP gateway, or bring your own memory MCP via a workspace memory-config.md.
@@ -196,6 +184,18 @@ Scaffold new LLM Council projects from existing templates (Template, Grounded, D
 
 ```
 /plugin install llm-council-creator@danielrosehill
+```
+
+---
+
+#### Marketplace Estate
+
+Run several plugin marketplaces as one estate: one registry, status, alignment audit, GitHub version-drift checks, moving plugins between marketplaces, registering new ones, and dated estate snapshots.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Marketplace-Estate)
+
+```
+/plugin install marketplace-estate@danielrosehill
 ```
 
 ---
