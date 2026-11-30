@@ -8,6 +8,7 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ### Added — 2026-11-30
 
+- `flow-control` 0.9.0: `sprint-loop` batches releases by judgement instead of one per sprint.
 - `flow-control` 0.8.0: `sprint-loop` starts itself as the harness `/loop` with a boilerplate sprint prompt.
 - `flow-control` 0.7.0: skill `promote-deferred` (deferred items to new sprints once the board is clear).
 - `folder-tree-templates` 1.1.0 (release v1.1): composable structures (facets type, doctype, ext, resolution, aspect, orientation, date), production state (`drafts-and-finals`, `keep-finals-only`), skills `compose-structure`, `sort-by-type`, `sort-media-by-resolution`; local, mounted and rclone remotes.
