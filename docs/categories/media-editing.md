@@ -58,7 +58,7 @@ Audio → branded music video (avp): waveform, logo, karaoke. Install audio-visu
 
 #### Frame Extraction
 
-Video frames: interval, random, keyframes, scene cuts, exact frame lookup, provenance stamps, contact sheets, GUI viewer.
+Video frames: interval, random, keyframes, scene cuts, exact lookup, cropping, provenance stamps, contact sheets, GUI viewer.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Frame-Extraction-Plugin)
 
