@@ -24,7 +24,7 @@ A comprehensive marketplace of Claude Code plugins for developers, system admini
 
 ## Available Plugins
 
-**222 plugins across 19 categories.** Browse a category below, then install any plugin with:
+**223 plugins across 19 categories.** Browse a category below, then install any plugin with:
 
 ```bash
 /plugin install <plugin-name>@danielrosehill
@@ -41,8 +41,8 @@ A comprehensive marketplace of Claude Code plugins for developers, system admini
 | **[Repo Scaffolding & Retrofitting](docs/categories/repo-scaffolding-retrofitting.md)** | 13 | `agent-ready-website`, `agentic-dev-workflows`, `dev-tools`, `favorite-plugins-installers`, `flow-control`, `kaizen`, `license-populator`, … (6 more) |
 | **[Privacy & Security](docs/categories/privacy-security.md)** | 11 | `dehashed`, `digital-evidence`, `gpg-ops`, `hardware-auth-keys`, `network-forensics`, `obfuscation-tools`, `plugin-vault`, `pseudospam-filter`, … (3 more) |
 | **[Regional](docs/categories/regional.md)** | 10 | `ikea-israel`, `israel-agent-skills`, `israel-foi`, `israel-open-data`, `israel-opening-hours`, `israel-post`, `maccabi-online-skills`, … (3 more) |
+| **[Network & Smart Home](docs/categories/network-smart-home.md)** | 9 | `adb-ops`, `cf-domain-reg-ops`, `find-my-device`, `home-assistant-mgmt`, `home-audio`, `mqtt-observability`, `network-playbook`, `tasker-adb`, … (1 more) |
 | **[Data & Datasets](docs/categories/data-datasets.md)** | 8 | `data-annotation`, `data-transformations`, `data-utils`, `data-visualisation-and-publishing`, `hf-publisher-tools`, `synthetic-data`, … (2 more) |
-| **[Network & Smart Home](docs/categories/network-smart-home.md)** | 8 | `adb-ops`, `cf-domain-reg-ops`, `home-assistant-mgmt`, `home-audio`, `mqtt-observability`, `network-playbook`, `tasker-adb`, `zigbee-home-maintenance` |
 | **[Hardware & Maker](docs/categories/hardware-maker.md)** | 7 | `bios-tuning`, `hardware-spec-assembly`, `imagemeter`, `label-printer`, `macro-deck`, `nfc-ops`, `obd-diagnostics` |
 | **[Marketing & Shopping](docs/categories/marketing-shopping.md)** | 7 | `aliexpress-shopper`, `amazon`, `bh-photo`, `freight-vol-calculator`, `pr-media-work`, `procurement-tools`, `shopping` |
 | **[QA & Agent Sessions](docs/categories/qa-agent-sessions.md)** | 6 | `agent-browsers`, `agent-deconfliction`, `ai-eval`, `multisession`, `passive-aggressive-pa`, `rudder` |

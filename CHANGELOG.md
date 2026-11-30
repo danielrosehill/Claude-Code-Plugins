@@ -8,6 +8,8 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ### Added — 2026-11-30
 
+- `find-my-device` 1.0.0 (danielrosehill/Find-My-Device): skill `ring-device` rings a phone/tracker via Google Find Hub (`google.com/android/find`) in the signed-in browser; also stops the sound.
+
 - `flow-control` 0.9.0: `sprint-loop` batches releases by judgement instead of one per sprint.
 - `flow-control` 0.8.0: `sprint-loop` starts itself as the harness `/loop` with a boilerplate sprint prompt.
 - `flow-control` 0.7.0: skill `promote-deferred` (deferred items to new sprints once the board is clear).

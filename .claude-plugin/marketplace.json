@@ -5387,6 +5387,30 @@
       ],
       "category": "Linux Sysadmin",
       "displayName": "Shell Aliases"
+    },
+    {
+      "name": "find-my-device",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Find-My-Device"
+      },
+      "description": "Ring your Android phone via Google Find Hub in the browser.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "android",
+        "find-my-device",
+        "find-hub",
+        "phone",
+        "browser-automation"
+      ],
+      "category": "Network & Smart Home",
+      "displayName": "Find My Device"
     }
   ]
 }

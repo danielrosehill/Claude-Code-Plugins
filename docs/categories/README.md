@@ -1,6 +1,6 @@
 # Plugin Categories
 
-222 plugins across 19 categories.
+223 plugins across 19 categories.
 
 | Category | Plugins |
 | --- | ---: |
@@ -13,8 +13,8 @@
 | [Repo Scaffolding & Retrofitting](repo-scaffolding-retrofitting.md) | 13 |
 | [Privacy & Security](privacy-security.md) | 11 |
 | [Regional](regional.md) | 10 |
+| [Network & Smart Home](network-smart-home.md) | 9 |
 | [Data & Datasets](data-datasets.md) | 8 |
-| [Network & Smart Home](network-smart-home.md) | 8 |
 | [Hardware & Maker](hardware-maker.md) | 7 |
 | [Marketing & Shopping](marketing-shopping.md) | 7 |
 | [QA & Agent Sessions](qa-agent-sessions.md) | 6 |

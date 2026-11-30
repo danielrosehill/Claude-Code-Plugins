@@ -1,6 +1,6 @@
 # Network & Smart Home
 
-8 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+9 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -28,6 +28,18 @@ Cloudflare domains: search, buy, audit; CSV, expiry PDF, calendar reminders, WHO
 
 ```
 /plugin install cf-domain-reg-ops@danielrosehill
+```
+
+---
+
+#### Find My Device
+
+Ring your Android phone via Google Find Hub in the browser.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Find-My-Device)
+
+```
+/plugin install find-my-device@danielrosehill
 ```
 
 ---
