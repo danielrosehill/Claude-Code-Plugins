@@ -8,6 +8,7 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ### Added — 2026-11-30
 
+- `book-recs` 1.0.0 (danielrosehill/Book-Recs): book recommendations grounded in the user's reading history. Skills `setup`, `import-history` (Goodreads/StoryGraph/Amazon order CSVs), `log-book`, `taste-profile`, `recommend`, `more-like-this`, `find-copy` (edition, price, Prime, delivery). State lives in a private reading workspace.
 - `linux-disk-space` 1.0.0 (danielrosehill/Claude-Linux-Disk-Space-Plugin): `needspace` disk-full SOS command and skill `wiggle-room`; `reclaim-scan` with read-only `space-scan`; skills `caches`, `docker`, `dev-envs`, `stale-repos`, `big-files`, `system-packages`, `disk-usage`, `find-duplicates`, `setup`.
 - `linux-system-optimisation` 1.1.0: space skills `disk-usage`, `find-duplicates`, `prune-dev-clutter` moved to `linux-disk-space` (the last as `dev-envs`).
 

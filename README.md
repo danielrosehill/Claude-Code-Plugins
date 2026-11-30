@@ -24,7 +24,7 @@ A comprehensive marketplace of Claude Code plugins for developers, system admini
 
 ## Available Plugins
 
-**224 plugins across 19 categories.** Browse a category below, then install any plugin with:
+**225 plugins across 19 categories.** Browse a category below, then install any plugin with:
 
 ```bash
 /plugin install <plugin-name>@danielrosehill
@@ -37,7 +37,7 @@ A comprehensive marketplace of Claude Code plugins for developers, system admini
 | **[Media Editing](docs/categories/media-editing.md)** | 23 | `ai-video-producer`, `audio-production`, `audio-voice-id`, `avp-music-video`, `frame-extraction`, `gimp`, `google-photos`, … (16 more) |
 | **[Documentation & Writing](docs/categories/documentation-writing.md)** | 21 | `ai-attribution`, `comparison-artifacts`, `content-writing`, `decision-flowcharts`, `dev-project-docs`, `document-to-markdown`, `docx-redline`, … (14 more) |
 | **[Personal Productivity](docs/categories/personal-productivity.md)** | 20 | `agent-exchange`, `brainstorm`, `budgeting`, `business-idea-eval`, `decision-evaluation-framework`, `declutter-genie`, `diary-planner`, … (13 more) |
-| **[Research & Learning](docs/categories/research-learning.md)** | 19 | `air-quality-toolkit`, `geopol-sim`, `image-osint`, `israel-gis`, `israel-osint`, `jewish-texts-reference`, `jewish-utilities`, … (12 more) |
+| **[Research & Learning](docs/categories/research-learning.md)** | 20 | `air-quality-toolkit`, `book-recs`, `geopol-sim`, `image-osint`, `israel-gis`, `israel-osint`, `jewish-texts-reference`, `jewish-utilities`, … (12 more) |
 | **[Repo Scaffolding & Retrofitting](docs/categories/repo-scaffolding-retrofitting.md)** | 13 | `agent-ready-website`, `agentic-dev-workflows`, `dev-tools`, `favorite-plugins-installers`, `flow-control`, `kaizen`, `license-populator`, … (6 more) |
 | **[Privacy & Security](docs/categories/privacy-security.md)** | 11 | `dehashed`, `digital-evidence`, `gpg-ops`, `hardware-auth-keys`, `network-forensics`, `obfuscation-tools`, `plugin-vault`, `pseudospam-filter`, … (3 more) |
 | **[Regional](docs/categories/regional.md)** | 10 | `ikea-israel`, `israel-agent-skills`, `israel-foi`, `israel-open-data`, `israel-opening-hours`, `israel-post`, `maccabi-online-skills`, … (3 more) |

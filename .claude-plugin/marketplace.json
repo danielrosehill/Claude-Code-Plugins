@@ -5437,6 +5437,30 @@
       ],
       "category": "Network & Smart Home",
       "displayName": "Find My Device"
+    },
+    {
+      "name": "book-recs",
+      "displayName": "Book Recs",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Book-Recs"
+      },
+      "description": "Book recs from your own reading history: Goodreads/Amazon import, verdicts, taste profile, 'more like this', and finding a Prime copy.",
+      "category": "Research & Learning",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "books",
+        "reading",
+        "recommendations",
+        "goodreads",
+        "amazon"
+      ]
     }
   ]
 }

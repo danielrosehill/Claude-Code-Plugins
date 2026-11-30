@@ -1,6 +1,6 @@
 # Research & Learning
 
-19 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+20 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -16,6 +16,18 @@ Look up current and historical air quality, calculate AQI from raw pollutant rea
 
 ```
 /plugin install air-quality-toolkit@danielrosehill
+```
+
+---
+
+#### Book Recs
+
+Book recs from your own reading history: Goodreads/Amazon import, verdicts, taste profile, 'more like this', and finding a Prime copy.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Book-Recs)
+
+```
+/plugin install book-recs@danielrosehill
 ```
 
 ---
