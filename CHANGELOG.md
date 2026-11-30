@@ -8,6 +8,9 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ### Added — 2026-11-30
 
+- `linux-disk-space` 1.0.0 (danielrosehill/Claude-Linux-Disk-Space-Plugin): `needspace` disk-full SOS command and skill `wiggle-room`; `reclaim-scan` with read-only `space-scan`; skills `caches`, `docker`, `dev-envs`, `stale-repos`, `big-files`, `system-packages`, `disk-usage`, `find-duplicates`, `setup`.
+- `linux-system-optimisation` 1.1.0: space skills `disk-usage`, `find-duplicates`, `prune-dev-clutter` moved to `linux-disk-space` (the last as `dev-envs`).
+
 - `find-my-device` 1.0.0 (danielrosehill/Find-My-Device): skill `ring-device` rings a phone/tracker via Google Find Hub (`google.com/android/find`) in the signed-in browser; also stops the sound.
 
 - `flow-control` 0.9.0: `sprint-loop` batches releases by judgement instead of one per sprint.

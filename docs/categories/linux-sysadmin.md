@@ -1,6 +1,6 @@
 # Linux Sysadmin
 
-28 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+29 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -188,6 +188,18 @@ Linux desktop debugging toolkit — targeted journal/boot/log inspection skills 
 
 ---
 
+#### Linux Disk Space
+
+Disk-full SOS and routine reclaim for Linux. `needspace` frees regenerable caches in seconds before the box locks up, then starts Claude in emergency mode. Read-only scanner plus skills for caches, Docker, duplicate/idle Python envs, node_modules, stale git clones, big files, duplicates, snap/flatpak/kernels; btrfs-aware.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Linux-Disk-Space-Plugin)
+
+```
+/plugin install linux-disk-space@danielrosehill
+```
+
+---
+
 #### Linux Packaging
 
 Linux packaging and release workflows — Debian/.deb builds, npm publishing, GitHub release creation, agent deploy scripts, and local debugging
@@ -202,7 +214,7 @@ Linux packaging and release workflows — Debian/.deb builds, npm publishing, Gi
 
 #### Linux System Optimisation
 
-Performance and space optimisation for Linux desktops — hardware-aware CPU/GPU/disk/memory benchmarks with governor / I/O scheduler / sysctl tuning, plus disk-usage analysis (BTRFS-aware), duplicate-file detection, package audit, and dev-clutter pruning (venvs, node_modules, caches).
+Performance optimisation for Linux desktops — hardware-aware CPU/GPU/disk/memory benchmarks with governor / I/O scheduler / sysctl tuning, plus an installed-package audit. Disk-space work is in linux-disk-space.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Linux-System-Optimisation-Plugin)
 

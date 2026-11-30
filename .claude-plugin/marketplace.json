@@ -2629,15 +2629,41 @@
       ]
     },
     {
+      "name": "linux-disk-space",
+      "displayName": "Linux Disk Space",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Claude-Linux-Disk-Space-Plugin"
+      },
+      "description": "Disk-full SOS and routine reclaim for Linux. `needspace` frees regenerable caches in seconds before the box locks up, then starts Claude in emergency mode. Read-only scanner plus skills for caches, Docker, duplicate/idle Python envs, node_modules, stale git clones, big files, duplicates, snap/flatpak/kernels; btrfs-aware.",
+      "category": "Linux Sysadmin",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "linux",
+        "disk",
+        "storage",
+        "cleanup",
+        "emergency",
+        "docker",
+        "venv"
+      ]
+    },
+    {
       "name": "linux-system-optimisation",
       "displayName": "Linux System Optimisation",
       "source": {
         "source": "github",
         "repo": "danielrosehill/Claude-Linux-System-Optimisation-Plugin"
       },
-      "description": "Performance and space optimisation for Linux desktops — hardware-aware CPU/GPU/disk/memory benchmarks with governor / I/O scheduler / sysctl tuning, plus disk-usage analysis (BTRFS-aware), duplicate-file detection, package audit, and dev-clutter pruning (venvs, node_modules, caches).",
+      "description": "Performance optimisation for Linux desktops — hardware-aware CPU/GPU/disk/memory benchmarks with governor / I/O scheduler / sysctl tuning, plus an installed-package audit. Disk-space work is in linux-disk-space.",
       "category": "Linux Sysadmin",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
