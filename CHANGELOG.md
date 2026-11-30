@@ -6,6 +6,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Added — 2026-11-30
+
+- `frame-extraction` 1.0.0 (danielrosehill/Frame-Extraction-Plugin): video frame extraction. Skills `extract-interval` (every Nth frame / N seconds / evenly spaced / seeded random), `extract-at` (exact frame by time or number, VFR-exact frame↔time lookup), `extract-keyframes`, `extract-scenes`, `stamp-frames` (burn source, frame, timecode, extraction date, source hash), `contact-sheet`, `frame-viewer`. Interval/at and the GUI drive Video Frame Extractor (danielrosehill/Video-Frame-Extractor); shared `manifest.json` schema.
+
 ### Added — 2026-11-29
 
 - `image-osint` (Image OSINT — photo time series): register handheld photo series to one view, dated grids, analyst-style annotation, PDF imagery assessments.

@@ -1,6 +1,6 @@
 # Media Editing
 
-22 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+23 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -52,6 +52,18 @@ Audio → branded music video (avp): waveform, logo, karaoke. Install audio-visu
 
 ```
 /plugin install avp-music-video@danielrosehill
+```
+
+---
+
+#### Frame Extraction
+
+Video frames: interval, random, keyframes, scene cuts, exact frame lookup, provenance stamps, contact sheets, GUI viewer.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Frame-Extraction-Plugin)
+
+```
+/plugin install frame-extraction@danielrosehill
 ```
 
 ---

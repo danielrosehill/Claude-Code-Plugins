@@ -5339,6 +5339,30 @@
       ],
       "category": "Research & Learning",
       "displayName": "Image OSINT — photo time series"
+    },
+    {
+      "name": "frame-extraction",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Frame-Extraction-Plugin"
+      },
+      "description": "Video frames: interval, random, keyframes, scene cuts, exact frame lookup, provenance stamps, contact sheets, GUI viewer.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "video",
+        "frames",
+        "ffmpeg",
+        "forensics",
+        "scene-detection"
+      ],
+      "category": "Media Editing",
+      "displayName": "Frame Extraction"
     }
   ]
 }
