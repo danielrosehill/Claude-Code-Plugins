@@ -4011,7 +4011,7 @@
       },
       "description": "Capture mid-task ideas, bugs and asks into sprints, keep going. Triages each item (category, priority P0-P3) into the current sprint, next sprint, backlog or ideas in an in-repo planning/ scaffold, then resumes the task in hand. Also plans sprints, gates releases until the sprint is done, answers what's next and resumes the latest sprint in a fresh session. Also keeps a folder-as-status sprint board (todo, in-progress, done): add, update, move, merge and split sprints you hand over.",
       "category": "Repo Scaffolding & Retrofitting",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
