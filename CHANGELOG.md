@@ -8,6 +8,7 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ### Added — 2026-11-30
 
+- `flow-control` 0.5.0: sprint board skills `board-setup`, `add-sprint`, `update-sprint`, `move-sprint`, `merge-sprints`, `split-sprint` (`project-management/{todo,in-progress,done}`, one file per sprint, folder = status).
 - `shell-aliases` 1.0.0 (danielrosehill/Shell-Aliases-Plugin): skills `bash-aliases` (add/edit/list/remove in `~/.bash_aliases` with backups), `z-aliases` (z jump names via zalias, with competing-path check and jump verification), `setup` (install/update zoxide and zalias, rc wiring, self-test).
 - `frame-extraction` 1.1.0 (release v1.1): skill `crop-frame` (frame cropped to a rectangle or aspect ratio via Video Frame Extractor v1.0 `--crop`), `ffx.py crop-rect`; stamps show the crop.
 - `frame-extraction` 1.0.0 (danielrosehill/Frame-Extraction-Plugin): video frame extraction. Skills `extract-interval` (every Nth frame / N seconds / evenly spaced / seeded random), `extract-at` (exact frame by time or number, VFR-exact frame↔time lookup), `extract-keyframes`, `extract-scenes`, `stamp-frames` (burn source, frame, timecode, extraction date, source hash), `contact-sheet`, `frame-viewer`. Interval/at and the GUI drive Video Frame Extractor (danielrosehill/Video-Frame-Extractor); shared `manifest.json` schema.
