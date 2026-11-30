@@ -8,6 +8,7 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ### Added — 2026-11-30
 
+- `folder-tree-templates` 1.1.0 (release v1.1): composable structures (facets type, doctype, ext, resolution, aspect, orientation, date), production state (`drafts-and-finals`, `keep-finals-only`), skills `compose-structure`, `sort-by-type`, `sort-media-by-resolution`; local, mounted and rclone remotes.
 - `flow-control` 0.6.0: skill `sprint-loop` (work the sprint board autonomously until it is empty, then a one-table wrap-up).
 - `ubuntu-admin` 1.4.0: skill `shell-aliases` is now a pointer to the `shell-aliases` plugin (`bash-aliases`, `z-aliases`, `setup`).
 - `flow-control` 0.5.0: sprint board skills `board-setup`, `add-sprint`, `update-sprint`, `move-sprint`, `merge-sprints`, `split-sprint` (`project-management/{todo,in-progress,done}`, one file per sprint, folder = status).

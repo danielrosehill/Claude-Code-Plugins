@@ -118,7 +118,7 @@ Filesystem organisation — scan, dedupe, cleanup, rename, sort for local direct
 
 #### Folder Tree Templates
 
-Dated folder-tree templates (months, year/month, year/month/day, flat DDMMYY, current-and-past): seed them, restructure existing trees into them, sort files by metadata date. Your own templates live in a private overlay.
+Folder trees by date, file type, resolution, aspect ratio or drafts/final; composable; local, mounted or rclone.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Folder-Tree-Templates)
 

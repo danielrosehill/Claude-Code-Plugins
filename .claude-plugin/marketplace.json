@@ -4541,9 +4541,9 @@
         "source": "github",
         "repo": "danielrosehill/Folder-Tree-Templates"
       },
-      "description": "Dated folder-tree templates (months, year/month, year/month/day, flat DDMMYY, current-and-past): seed them, restructure existing trees into them, sort files by metadata date. Your own templates live in a private overlay.",
+      "description": "Folder trees by date, file type, resolution, aspect ratio or drafts/final; composable; local, mounted or rclone.",
       "category": "Linux Sysadmin",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
