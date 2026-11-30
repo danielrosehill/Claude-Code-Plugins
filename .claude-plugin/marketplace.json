@@ -5363,6 +5363,30 @@
       ],
       "category": "Media Editing",
       "displayName": "Frame Extraction"
+    },
+    {
+      "name": "shell-aliases",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Shell-Aliases-Plugin"
+      },
+      "description": "Bash aliases and z (zoxide) jump aliases via zalias: add, list, remove; setup installs zoxide + zalias.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "bash",
+        "aliases",
+        "zoxide",
+        "zalias",
+        "shell"
+      ],
+      "category": "Linux Sysadmin",
+      "displayName": "Shell Aliases"
     }
   ]
 }
