@@ -6,6 +6,11 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Changed — 2026-12-01
+
+- `amazon` 2.3.0: skill `amazon-hasdata` and `scripts/hasdata_amazon.py`, Amazon search and product data through HasData's hosted API (10 credits a call, free plan ~100 calls a month), now the first route in `amazon-fetch-route`.
+- `feedback` 0.10.0: skill `form-to-pdf` and `bin/form-to-pdf`, which print a form in its own layout to PDF and hand it on (email, drive, save).
+
 ### Added — 2026-11-30
 
 - `book-recs` 1.0.0 (danielrosehill/Book-Recs): book recommendations grounded in the user's reading history. Skills `setup`, `import-history` (Goodreads/StoryGraph/Amazon order CSVs), `log-book`, `taste-profile`, `recommend`, `more-like-this`, `find-copy` (edition, price, Prime, delivery). State lives in a private reading workspace.
