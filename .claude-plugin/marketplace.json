@@ -5127,9 +5127,9 @@
         "source": "github",
         "repo": "danielrosehill/GitHub-Ops-Plugin"
       },
-      "description": "GitHub master repos, bulk ops and safe repo primitives: master repos with app/site repos as submodules (new or consolidated), plugin + companion workspace and template repos, bulk topics/visibility/archive/rename, bulk pull/push, exists/list/create/delete.",
+      "description": "GitHub master repos, bulk ops and safe repo primitives: master repos with app/site repos as submodules (new or consolidated), plugin + companion workspace and template repos, bulk topics/visibility/archive/rename, bulk file changes, cross-repo search, hygiene audit, CI/deploy status, PRs, Actions secrets and labels/rulesets, bulk pull/push, exists/list/create/delete.",
       "category": "Git & GitHub",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
