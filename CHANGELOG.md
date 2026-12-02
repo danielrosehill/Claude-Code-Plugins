@@ -6,6 +6,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Changed — 2026-12-02
+
+- `github-ops` 1.3.0: six bulk skills — `bulk-search` (which repos contain X), `bulk-audit` (hygiene report), `bulk-ci-status` (Actions/Pages/deploy status), `bulk-prs` (merge/close PRs across repos), `bulk-secrets-vars` (Actions secrets and variables), `bulk-labels-rules` (labels, rulesets, templates); broader triggers on the existing bulk skills.
+
 ### Changed — 2026-12-01
 
 - `amazon` 2.3.0: skill `amazon-hasdata` and `scripts/hasdata_amazon.py`, Amazon search and product data through HasData's hosted API (10 credits a call, free plan ~100 calls a month), now the first route in `amazon-fetch-route`.
