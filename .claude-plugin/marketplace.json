@@ -4999,6 +4999,30 @@
       ]
     },
     {
+      "name": "israel-gov-contact",
+      "displayName": "Israel Gov Contact",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Israel-Gov-Contact-Plugin"
+      },
+      "description": "Contact Israeli government and municipal offices through their own channels: Hebrew letters, official web forms with fields mapped, reference numbers recorded. Starts with the Jerusalem Mayor's office.",
+      "category": "Regional",
+      "version": "0.1.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "israel",
+        "government",
+        "municipality",
+        "jerusalem",
+        "civic"
+      ]
+    },
+    {
       "name": "context-mgmt",
       "displayName": "Context Mgmt",
       "source": {
