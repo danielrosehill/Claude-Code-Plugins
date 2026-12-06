@@ -6,6 +6,7 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+- 2026-12-06: listed versions synced with plugin.json for 23 plugins (marketplace-estate versions --apply).
 ### Changed — 2026-12-06
 
 Rationalisation from Daniel's 2026-12-06 voice note (decisions: CC-Plugins-Planner `evaluations/2026-12-06/`). Marketplace 2.2.0, 206 plugins.
