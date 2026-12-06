@@ -1,6 +1,6 @@
 # AI & Context
 
-25 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+21 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -80,21 +80,9 @@ Import a ChatGPT conversation into local files via the browser. Captures the ful
 
 ---
 
-#### Claude User Memory
-
-Backend-agnostic persistent user memory for Claude Code. Ships a save/recall/commit contract with personal/work context routing; defaults to the `memory` upstream on an MCP gateway, or bring your own memory MCP via a workspace memory-config.md.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-User-Memory-Plugin)
-
-```
-/plugin install user-memory@danielrosehill
-```
-
----
-
 #### Context Mgmt
 
-Measure and trim what a fresh agent session loads, checkpoint cluttered sessions, chunk CLAUDE.md, and sync CONTEXT.md with CLAUDE.md.
+Context management for Claude Code: trim what a fresh session loads, chunk repo and user-level CLAUDE.md, keep CONTEXT.md in sync, and build, recall and maintain the user's own background context and memory.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Context-Mgmt)
 
@@ -106,12 +94,12 @@ Measure and trim what a fresh agent session loads, checkpoint cluttered sessions
 
 #### Custom Model Planning
 
-Plan small custom models and fine-tunes, then save training recipes privately and run them on Modal, RunPod or local Unsloth.
+The AI model development plugin: plan small custom models and fine-tunes (Hub check, research, spec), design schemas and run data annotation (Label Studio, private Hugging Face Spaces, in-session, batch or voice), then save training recipes in a private repo and run them on Modal, RunPod or local Unsloth, customised from user overlays that survive updates.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Custom-Model-Planning-Plugin)
 
 ```
-/plugin install custom-model-planning@danielrosehill
+/plugin install ai-model-development@danielrosehill
 ```
 
 ---
@@ -212,30 +200,6 @@ Start here: browse these plugins by theme, find one for a task, see what's new. 
 
 ---
 
-#### New Task Split
-
-Auto-/clear on a new task: local ONNX classifier moves unrelated prompts to a fresh session. claudehook trial launcher, install, toggle, update-model, remove.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/New-Task-Split)
-
-```
-/plugin install new-task-split@danielrosehill
-```
-
----
-
-#### Personal Context
-
-Builds and maintains a persistent, portable background context layer about the user — intake interview, ingestion of material they already have, gap analysis, scoped retrieval, maintenance and export. Plain markdown entries in a store the user owns, read through declared scopes and sensitivity levels; explicitly does not use model-managed memory. Ships the Portable Context Contract so issue-scoped workspaces can read it without re-asking who the person is.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Personal-Context-Plugin)
-
-```
-/plugin install personal-context@danielrosehill
-```
-
----
-
 #### Prompt Engineering Library
 
 71 prompt-engineering system prompts (generate, edit, analyse, format) and 10 snippets, with skills to improve and assemble prompts.
@@ -292,18 +256,6 @@ Persona-recipe library for swapping Claude into themed personalities (Daredevil,
 
 ```
 /plugin install style-switcher@danielrosehill
-```
-
----
-
-#### User-Claude-MD
-
-Manage the user-level ~/.claude/CLAUDE.md and its chunked ~/.claude/context/ directory — audit, chunk, list, and edit global Claude Code user context for token efficiency.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/User-Claude-MD-Plugin)
-
-```
-/plugin install user-context-file@danielrosehill
 ```
 
 ---

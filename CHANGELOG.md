@@ -6,6 +6,14 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Changed — 2026-12-06
+
+Rationalisation from Daniel's 2026-12-06 voice note (decisions: CC-Plugins-Planner `evaluations/2026-12-06/`). Marketplace 2.2.0, 206 plugins.
+
+- **Folded** (skills moved into the keeper; retired entries removed): multisession, new-task-split, rudder → `flow-control`; personal-context, user-context-file, user-memory → `context-mgmt`; linux-debugging, linux-packaging → `linux-system-optimisation`; mqtt-observability, zigbee-home-maintenance → `smart-home`; kaizen-please → `kaizen`; kde-agent-workspace → `kde-plasma`; remote-video-editing → `video-editing`; ai-attribution → `technical-docs`; netek-disconnect → `israel-agent-skills`; data-annotation → `ai-model-development`; email-batcher → `email-toolkit`.
+- **Renamed:** custom-model-planning → `ai-model-development`, eml-toolkit → `email-toolkit`, unofficial-mcp-builder → `mcp-development`, userscript-development → `user-scripts`, obfuscation-tools → `privacy`, rclone-manager → `cloud-storage-tools`, spec-led-certification → `professional-development`, teach-this-repo → `code-education`, business-idea-eval → `ai-as-judge`.
+- **Archived** to the new marketplace `danielrosehill-archived` ([danielrosehill/Claude-Code-Plugins-Archived](https://github.com/danielrosehill/Claude-Code-Plugins-Archived)): voicenotes, passive-aggressive-pa, proxmox-mgmt.
+
 ### Changed — 2026-12-02
 
 - `github-ops` 1.3.0: six bulk skills — `bulk-search` (which repos contain X), `bulk-audit` (hygiene report), `bulk-ci-status` (Actions/Pages/deploy status), `bulk-prs` (merge/close PRs across repos), `bulk-secrets-vars` (Actions secrets and variables), `bulk-labels-rules` (labels, rulesets, templates); broader triggers on the existing bulk skills.

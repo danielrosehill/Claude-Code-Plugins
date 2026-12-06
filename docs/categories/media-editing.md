@@ -1,6 +1,6 @@
 # Media Editing
 
-23 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+22 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -176,18 +176,6 @@ Manage OBS Studio on Linux: detect install type, enable obs-websocket, bundled o
 
 ---
 
-#### Remote Video Editing
-
-Video editing and rendering on rented cloud GPUs (Modal): offload heavy jobs like AI voice cleanup from a local machine.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Remote-Video-Editing)
-
-```
-/plugin install remote-video-editing@danielrosehill
-```
-
----
-
 #### Screenshotting
 
 Linux screenshots from the CLI: capture, annotate, OCR, scan for PII and secrets, then redact or spoof live pages with stand-in data.
@@ -262,7 +250,7 @@ TTS listening pages: compare clips side by side, save picks. Voice candidates, o
 
 #### Video Editing
 
-Video editing, transcoding, video processing, and multimedia workflow automation. Two-tier workspace (index + project), per-user data store, and a growing set of ffmpeg/MLT/Kdenlive primitives.
+Video editing on the local machine (Kdenlive, melt, ffmpeg render profiles, transcodes, silence cutting, subtitles, loudness, NAS sync) plus GPU-heavy and long jobs offloaded to Modal (AI voice cleanup with Sidon, intro/outro renders) with a reusable job-script library.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Video-Editor-Plugin)
 

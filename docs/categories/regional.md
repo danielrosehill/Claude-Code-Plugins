@@ -22,7 +22,7 @@ Stock counts, aisle/bin and prices across IKEA Israel's 5 branches.
 
 #### Israel Agent Skills
 
-Claude Code agent skills for Israel-specific workflows: emergency readiness utilities, medicine and drug registry lookups, Kol Zchut rights lookups, municipal and transport information, and regional lookups. For Hebrew correspondence and typography see the rtl-skills plugin.
+Israel utilities for Claude Code: Hebrew and Israel-specific lookups, civic and consumer workflows (including cancelling Israeli subscriptions via netek.co.il), healthcare, travel and emergency-readiness skills.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Israel-Agent-Skills-Plugin)
 
@@ -40,6 +40,18 @@ Israeli FOI requests (חופש המידע): right authority, Hebrew draft, filin
 
 ```
 /plugin install israel-foi@danielrosehill
+```
+
+---
+
+#### Israel Gov Contact
+
+Contact Israeli government and municipal offices through their own channels: Hebrew letters, official web forms with fields mapped, reference numbers recorded. Starts with the Jerusalem Mayor's office.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Israel-Gov-Contact-Plugin)
+
+```
+/plugin install israel-gov-contact@danielrosehill
 ```
 
 ---
@@ -88,18 +100,6 @@ Maccabi Online (Israel health fund) portal: meds, appointments, doctor messages,
 
 ```
 /plugin install maccabi-online-skills@danielrosehill
-```
-
----
-
-#### Netek Disconnect
-
-Cancel Israeli service subscriptions (ניתוק) through netek.co.il — mobile, internet, landline, TV, international calling, water bars, newspapers and credit cards across 55 providers. Resolves the provider and exact Hebrew service string, validates the Israeli ID checksum and address, shows the exact request before sending, and submits only on explicit confirmation. Falls back to filling the form in Chrome when the API changes. Uses Netek's own private, undocumented backend — not a published API.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/netek-disconnect-plugin)
-
-```
-/plugin install netek-disconnect@danielrosehill
 ```
 
 ---

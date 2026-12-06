@@ -58,7 +58,7 @@ Curated batches of third-party Claude Code plugins, grouped by type/theme, insta
 
 #### Flow Control
 
-Capture mid-task ideas, bugs and asks into sprints, keep going. Triages each item (category, priority P0-P3) into the current sprint, next sprint, backlog or ideas in an in-repo planning/ scaffold, then resumes the task in hand. Also plans sprints, gates releases until the sprint is done, answers what's next and resumes the latest sprint in a fresh session. Also keeps a folder-as-status sprint board (todo, in-progress, done): add, update, move, merge and split sprints you hand over.
+Stay in flow and in control of your sessions. Capture triages mid-task ideas, bugs and asks into an in-repo planning/ scaffold (current or next sprint, backlog, ideas) and resumes the task; plans sprints, gates releases, answers what's next, resumes the latest sprint and keeps a folder-as-status sprint board. Also hands work between Claude sessions with a confirmed receipt, spawns, lays out and restores Konsole sessions, notifies by desktop or phone, runs sessions on remote machines, auto-splits unrelated prompts into a fresh session (local ONNX classifier hook), and carries session utilities: leftover and blocker capture, session logs, repo spawning, MCP and primitive references, and the canonical user-data storage convention. Absorbed multisession, new-task-split and rudder on 2026-12-06.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Flow-Control)
 
@@ -70,7 +70,7 @@ Capture mid-task ideas, bugs and asks into sprints, keep going. Triages each ite
 
 #### Kaizen
 
-Kaizen for mature codebases: atomic improvements, one commit each, tracked pass by pass from a baseline. Init, intake, step, pass skills.
+Kaizen for any project, code or not: break work into small steps, take them one at a time, keep a shared journal and review progress, with a code track that ships each improvement to a working codebase as one verified commit.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Kaizen)
 
@@ -130,24 +130,24 @@ Component-level review of a project's technology stack, not its code — records
 
 #### Unofficial MCP Builder
 
-Author and maintain unofficial MCP servers for third-party APIs that don't ship one. Generate a server from the vendor's API docs verified against the live API with your own key, detect upstream drift on a schedule, and smoke-test against real operations. Bound by a committed api-surface.yaml recording what the API actually does versus what its docs claim. Publishes to npm.
+MCP server development: build, maintain and test MCP servers. First track: unofficial servers for third-party APIs that don't ship one, generated from the vendor's docs, verified against the live API with the user's own key, kept in sync as the upstream drifts, smoke-tested against real operations and published to npm.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Unofficial-MCP-Builder-Plugin)
 
 ```
-/plugin install unofficial-mcp-builder@danielrosehill
+/plugin install mcp-development@danielrosehill
 ```
 
 ---
 
 #### Userscript Development
 
-Develop, test, and publish Tampermonkey userscripts — scaffolding, in-browser validation via Claude in Chrome, README generation, and version bumping.
+Develop, test, install and publish browser user scripts. Tampermonkey (and Greasemonkey/Violentmonkey-compatible) skills cover scaffolding, in-browser validation via Claude in Chrome, README generation and version bumping.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Userscript-Development-Plugin)
 
 ```
-/plugin install userscript-development@danielrosehill
+/plugin install user-scripts@danielrosehill
 ```
 
 ---

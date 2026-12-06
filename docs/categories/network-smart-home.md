@@ -1,6 +1,6 @@
 # Network & Smart Home
 
-9 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+7 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -68,18 +68,6 @@ Network speakers and multi-room audio across backends (Music Assistant, Lyrion/S
 
 ---
 
-#### MQTT Observability
-
-Observe and interact with an MQTT broker — monitor all payloads, watch a specific topic, and publish messages. Stores broker credentials once and reuses them.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/mqtt-observability-plugin)
-
-```
-/plugin install mqtt-observability@danielrosehill
-```
-
----
-
 #### Network Playbook
 
 Document a home network so it can be rebuilt after a move: scan and probe it, then keep a printable PDF playbook and an agent-readable JSON definition.
@@ -100,18 +88,6 @@ Tasker on Android over ADB: build profiles via its editor
 
 ```
 /plugin install tasker-adb@danielrosehill
-```
-
----
-
-#### Zigbee Home Maintenance
-
-Maintain a home Zigbee network — onboard MQTT broker, coordinator (SMLight / Sonoff / ConBee / etc.), and Home Assistant; manage credentials, network exports, and routine maintenance.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Zigbee-Home-Maintenance-Plugin)
-
-```
-/plugin install zigbee-home-maintenance@danielrosehill
 ```
 
 ---

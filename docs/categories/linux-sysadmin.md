@@ -1,6 +1,6 @@
 # Linux Sysadmin
 
-29 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+25 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -140,21 +140,9 @@ Free-key finder + shortcut builder for Ubuntu: probe keys, audit bindings, bind 
 
 ---
 
-#### KDE Agent Workspace
-
-Give Claude its own KDE Plasma virtual desktop, or a headless sandbox KWin on a private bus: list desktops, create a "Claude" or "AI Agents" desktop, launch and test GUI or terminal apps there without taking over the user's screen (AT-SPI input, KWin window capture), bind the agent desktop to its own display output. Plasma 6 on Wayland.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-KDE-Agent-Workspace-Plugin)
-
-```
-/plugin install kde-agent-workspace@danielrosehill
-```
-
----
-
 #### KDE Plasma
 
-KDE Plasma (Wayland) runtime utilities — KWin scripting, plasmoid management, panel layout backup, virtual desktops & activities, KGlobalAccel shortcuts, theme/look-and-feel switching, KDE Connect, Klipper, Baloo, kwriteconfig safe-edit, plasma-restart helpers, qdbus introspection, kscreen save/apply, KWallet ops. Complements generic Linux desktop-management plugins.
+WORK IN PROGRESS — KDE Plasma (Wayland) runtime utilities plus an agent workspace: operate the desktop (KWin scripting, plasmoids, panels, virtual desktops & activities, shortcuts, themes, KDE Connect, Klipper, Baloo, KWallet, kwriteconfig, qdbus) and give Claude its own virtual desktop or headless sandbox KWin to launch and test GUI apps without taking over the user's screen. Pairs with a distro-layer plugin. Many runtime skills are unverified; global-shortcut writes are known not to apply on Plasma 6 Wayland.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-KDE-Plasma-Plugin)
 
@@ -176,18 +164,6 @@ Bluetooth on Linux from the command line, because the desktop pairing dialogs ar
 
 ---
 
-#### Linux Debugging
-
-Linux desktop debugging toolkit — targeted journal/boot/log inspection skills plus proactive logging instrumentation (persistent journald, kdump, sysstat, OOM protection) so AI agents can analyze hard crashes, freezes, and runtime issues. Targets Ubuntu + Wayland; forkable for other distros.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Linux-Debugging-Plugin)
-
-```
-/plugin install linux-debugging@danielrosehill
-```
-
----
-
 #### Linux Disk Space
 
 Disk-full SOS and routine reclaim for Linux. `needspace` frees regenerable caches in seconds before the box locks up, then starts Claude in emergency mode. Read-only scanner plus skills for caches, Docker, duplicate/idle Python envs, node_modules, stale git clones, big files, duplicates, snap/flatpak/kernels; btrfs-aware.
@@ -200,21 +176,9 @@ Disk-full SOS and routine reclaim for Linux. `needspace` frees regenerable cache
 
 ---
 
-#### Linux Packaging
-
-Linux packaging and release workflows — Debian/.deb builds, npm publishing, GitHub release creation, agent deploy scripts, and local debugging
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Linux-Packaging-Plugin)
-
-```
-/plugin install linux-packaging@danielrosehill
-```
-
----
-
 #### Linux System Optimisation
 
-Performance optimisation for Linux desktops — hardware-aware CPU/GPU/disk/memory benchmarks with governor / I/O scheduler / sysctl tuning, plus an installed-package audit. Disk-space work is in linux-disk-space.
+Linux desktop toolkit: hardware-aware benchmarks and tuning, installed-package audit, crash/journal/boot/OOM debugging with proactive logging instrumentation, and Debian/npm packaging and release workflows. Disk-space work lives in linux-disk-space.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Linux-System-Optimisation-Plugin)
 
@@ -260,26 +224,14 @@ Claude Code skills for taming Pipewire/Wireplumber audio on Linux — manage def
 
 ---
 
-#### Proxmox Mgmt
-
-Manage a Proxmox VE host via SSH and the Proxmox API — guided first-run onboarding, VM/CT lifecycle, storage and ZFS inspection, log review, and update workflows. Per-host config is stored outside the plugin so the same install works across multiple Proxmox environments.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Proxmox-Mgmt-Plugin)
-
-```
-/plugin install proxmox-mgmt@danielrosehill
-```
-
----
-
 #### Rclone Manager
 
-Routine rclone admin: install/update, add/list/edit/delete remotes, add/list/edit/remove mounts as systemd user units, config backup (one-off or automatic to a private git repo on a timer), migrate config between machines with path rewriting, and docs lookup.
+Cloud storage admin as agent skills. First part, rclone: check and install it, add, list, edit and delete remotes, add, list, edit and remove mounts (systemd user units), back up and migrate the config, and look up the official rclone docs for any backend, command or flag.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Rclone-Manager)
 
 ```
-/plugin install rclone-manager@danielrosehill
+/plugin install cloud-storage-tools@danielrosehill
 ```
 
 ---

@@ -82,12 +82,12 @@ Trace an IoT device's cloud egress, document it, lock it down: IP cameras, OPNse
 
 #### Obfuscation Tools
 
-Obfuscate logs, bug reports and sensitive documents: swap identifying details for plausible stand-ins at a chosen closeness.
+Privacy tools for sharing real material without the real details. First part, obfuscation: swap identifying details in logs, bug reports and sensitive documents for plausible stand-ins at a chosen closeness.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Obfuscation-Tools)
 
 ```
-/plugin install obfuscation-tools@danielrosehill
+/plugin install privacy@danielrosehill
 ```
 
 ---

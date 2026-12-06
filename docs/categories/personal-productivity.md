@@ -1,6 +1,6 @@
 # Personal Productivity
 
-20 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+17 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -46,12 +46,12 @@ Personal budgeting — log transactions, categorize, forecast, track goals, mont
 
 #### Business Idea Eval
 
-Evaluate, refine, and develop business ideas through structured lenses — VC review, TAM, B2B/B2C fit, assumptions, objections, hardware feasibility, dev specs, timelines, social impact — plus an LLM council pattern (subagents or Karpathy clone), synthesis, and Typst PDF outputs for internal and public-facing docs.
+AI as judge: structured judgement and feedback on things you bring it, through defined lenses, scorecards and an LLM council. First use case, business ideas: VC review, TAM, B2B/B2C fit, assumptions, objections, hardware feasibility, dev specs, timelines and social impact, an LLM council (subagents or Karpathy clone), synthesis, and Typst PDF outputs for internal and public-facing docs.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Business-Idea-Eval-Plugin)
 
 ```
-/plugin install business-idea-eval@danielrosehill
+/plugin install ai-as-judge@danielrosehill
 ```
 
 ---
@@ -104,18 +104,6 @@ Companion plugin for the donetick-mcp server. Bundles the MCP and adds skills fo
 
 ---
 
-#### EmailBatcher
-
-Batch client email updates into one daily/weekly digest: a team queues updates, a server sends them on schedule, urgent ones go at once.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/EmailBatcher)
-
-```
-/plugin install email-batcher@danielrosehill
-```
-
----
-
 #### Greeninvoice Ops
 
 Operational commands and a skill for working with the Green Invoice MCP server — invoices, clients, expenses, and monthly summaries.
@@ -148,18 +136,6 @@ Israeli shopping workflows — find-product orchestrator that runs every channel
 
 ```
 /plugin install israel-shopping@danielrosehill
-```
-
----
-
-#### Kaizen Please
-
-Kaizen for any project, not just code: small steps, a shared journal, reviews, the agent's Kaizen thoughts as PDF.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Kaizen-Please)
-
-```
-/plugin install kaizen-please@danielrosehill
 ```
 
 ---
@@ -220,18 +196,6 @@ Report bugs, request features, disclose security to vendors: per-vendor channel 
 
 ```
 /plugin install vendor-liaison@danielrosehill
-```
-
----
-
-#### Voicenotes
-
-Voicenotes.com: search, read, create; unofficial text and date-range export, tags, audio import. Not affiliated.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Voicenotes-Plugin)
-
-```
-/plugin install voicenotes@danielrosehill
 ```
 
 ---

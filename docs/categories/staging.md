@@ -34,7 +34,7 @@ Build and maintain curated resource lists of GitHub repos, Hugging Face models/d
 
 #### Smart Home
 
-Smart home — Home Assistant and Plex media server ops, with HA/media-server workspace variants. Multi-room audio is in home-audio.
+Smart home primitives: Home Assistant health and maintenance, Plex+NAS media server, MQTT broker monitoring and publishing, Zigbee network onboarding, plus a skill that scaffolds a smart-home workspace. Multi-room audio lives in home-audio.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Smart-Home-Plugin)
 

@@ -24,7 +24,7 @@ A comprehensive marketplace of Claude Code plugins for developers, system admini
 
 ## Available Plugins
 
-**225 plugins across 19 categories.** Browse a category below, then install any plugin with:
+**206 plugins across 19 categories.** Browse a category below, then install any plugin with:
 
 ```bash
 /plugin install <plugin-name>@danielrosehill
@@ -32,24 +32,24 @@ A comprehensive marketplace of Claude Code plugins for developers, system admini
 
 | Category | Plugins | Contents |
 | --- | ---: | --- |
-| **[Linux Sysadmin](docs/categories/linux-sysadmin.md)** | 29 | `backup-planner`, `batch-optical-archivist`, `conda-manager`, `copyq-scripting`, `debugging`, `device-sync`, `docker-manager`, … (22 more) |
-| **[AI & Context](docs/categories/ai-context.md)** | 25 | `ai-engineering`, `ai-model-research`, `ai-studio-builder`, `batch-inference`, `chatgpt-agent-builder`, `chatgpt-importer`, `context-mgmt`, … (18 more) |
-| **[Media Editing](docs/categories/media-editing.md)** | 23 | `ai-video-producer`, `audio-production`, `audio-voice-id`, `avp-music-video`, `frame-extraction`, `gimp`, `google-photos`, … (16 more) |
-| **[Documentation & Writing](docs/categories/documentation-writing.md)** | 21 | `ai-attribution`, `comparison-artifacts`, `content-writing`, `decision-flowcharts`, `dev-project-docs`, `document-to-markdown`, `docx-redline`, … (14 more) |
-| **[Personal Productivity](docs/categories/personal-productivity.md)** | 20 | `agent-exchange`, `brainstorm`, `budgeting`, `business-idea-eval`, `decision-evaluation-framework`, `declutter-genie`, `diary-planner`, … (13 more) |
-| **[Research & Learning](docs/categories/research-learning.md)** | 20 | `air-quality-toolkit`, `book-recs`, `geopol-sim`, `image-osint`, `israel-gis`, `israel-osint`, `jewish-texts-reference`, `jewish-utilities`, … (12 more) |
+| **[Linux Sysadmin](docs/categories/linux-sysadmin.md)** | 25 | `backup-planner`, `batch-optical-archivist`, `cloud-storage-tools`, `conda-manager`, `copyq-scripting`, `debugging`, `device-sync`, … (18 more) |
+| **[Media Editing](docs/categories/media-editing.md)** | 22 | `ai-video-producer`, `audio-production`, `audio-voice-id`, `avp-music-video`, `frame-extraction`, `gimp`, `google-photos`, … (15 more) |
+| **[AI & Context](docs/categories/ai-context.md)** | 21 | `ai-engineering`, `ai-model-development`, `ai-model-research`, `ai-studio-builder`, `batch-inference`, `chatgpt-agent-builder`, … (15 more) |
+| **[Documentation & Writing](docs/categories/documentation-writing.md)** | 20 | `comparison-artifacts`, `content-writing`, `decision-flowcharts`, `dev-project-docs`, `document-to-markdown`, `docx-redline`, `email-toolkit`, … (13 more) |
+| **[Research & Learning](docs/categories/research-learning.md)** | 20 | `air-quality-toolkit`, `book-recs`, `code-education`, `geopol-sim`, `image-osint`, `israel-gis`, `israel-osint`, `jewish-texts-reference`, … (12 more) |
+| **[Personal Productivity](docs/categories/personal-productivity.md)** | 17 | `agent-exchange`, `ai-as-judge`, `brainstorm`, `budgeting`, `decision-evaluation-framework`, `declutter-genie`, `diary-planner`, `donetick`, … (9 more) |
 | **[Repo Scaffolding & Retrofitting](docs/categories/repo-scaffolding-retrofitting.md)** | 13 | `agent-ready-website`, `agentic-dev-workflows`, `dev-tools`, `favorite-plugins-installers`, `flow-control`, `kaizen`, `license-populator`, … (6 more) |
-| **[Privacy & Security](docs/categories/privacy-security.md)** | 11 | `dehashed`, `digital-evidence`, `gpg-ops`, `hardware-auth-keys`, `network-forensics`, `obfuscation-tools`, `plugin-vault`, `pseudospam-filter`, … (3 more) |
-| **[Regional](docs/categories/regional.md)** | 10 | `ikea-israel`, `israel-agent-skills`, `israel-foi`, `israel-open-data`, `israel-opening-hours`, `israel-post`, `maccabi-online-skills`, … (3 more) |
-| **[Network & Smart Home](docs/categories/network-smart-home.md)** | 9 | `adb-ops`, `cf-domain-reg-ops`, `find-my-device`, `home-assistant-mgmt`, `home-audio`, `mqtt-observability`, `network-playbook`, `tasker-adb`, … (1 more) |
-| **[Data & Datasets](docs/categories/data-datasets.md)** | 8 | `data-annotation`, `data-transformations`, `data-utils`, `data-visualisation-and-publishing`, `hf-publisher-tools`, `synthetic-data`, … (2 more) |
+| **[Privacy & Security](docs/categories/privacy-security.md)** | 11 | `dehashed`, `digital-evidence`, `gpg-ops`, `hardware-auth-keys`, `network-forensics`, `plugin-vault`, `privacy`, `pseudospam-filter`, … (3 more) |
+| **[Regional](docs/categories/regional.md)** | 10 | `ikea-israel`, `israel-agent-skills`, `israel-foi`, `israel-gov-contact`, `israel-open-data`, `israel-opening-hours`, `israel-post`, … (3 more) |
+| **[Data & Datasets](docs/categories/data-datasets.md)** | 7 | `data-transformations`, `data-utils`, `data-visualisation-and-publishing`, `hf-publisher-tools`, `synthetic-data`, `taxonomy-creation`, `text-corpus-analysis` |
 | **[Hardware & Maker](docs/categories/hardware-maker.md)** | 7 | `bios-tuning`, `hardware-spec-assembly`, `imagemeter`, `label-printer`, `macro-deck`, `nfc-ops`, `obd-diagnostics` |
 | **[Marketing & Shopping](docs/categories/marketing-shopping.md)** | 7 | `aliexpress-shopper`, `amazon`, `bh-photo`, `freight-vol-calculator`, `pr-media-work`, `procurement-tools`, `shopping` |
-| **[QA & Agent Sessions](docs/categories/qa-agent-sessions.md)** | 6 | `agent-browsers`, `agent-deconfliction`, `ai-eval`, `multisession`, `passive-aggressive-pa`, `rudder` |
+| **[Network & Smart Home](docs/categories/network-smart-home.md)** | 7 | `adb-ops`, `cf-domain-reg-ops`, `find-my-device`, `home-assistant-mgmt`, `home-audio`, `network-playbook`, `tasker-adb` |
 | **[Git & GitHub](docs/categories/git-github.md)** | 4 | `gist-writer`, `github-explorer`, `github-ops`, `start-here` |
 | **[Data Discovery](docs/categories/data-discovery.md)** | 3 | `browser-data-capture`, `local-web-capture`, `site-skill-builder` |
 | **[Health](docs/categories/health.md)** | 3 | `family-systems-context`, `guava-health`, `spd-helper` |
 | **[Publishing & CMS](docs/categories/publishing-cms.md)** | 3 | `buttondown-mgmt`, `kdp-publishing`, `long-form-content` |
+| **[QA & Agent Sessions](docs/categories/qa-agent-sessions.md)** | 3 | `agent-browsers`, `agent-deconfliction`, `ai-eval` |
 | **[Staging](docs/categories/staging.md)** | 3 | `career`, `resource-list-builder`, `smart-home` |
 
 Full descriptions and per-plugin install commands live on each category page — see the [category index](docs/categories/README.md).

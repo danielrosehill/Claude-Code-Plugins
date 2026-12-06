@@ -1,21 +1,9 @@
 # Documentation & Writing
 
-21 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+20 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
-```
-
----
-
-#### AI Attribution
-
-AI transparency — document human vs AI contributions, add attribution, audit provenance.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-AI-Attribution-Plugin)
-
-```
-/plugin install ai-attribution@danielrosehill
 ```
 
 ---
@@ -94,12 +82,12 @@ Word .docx tracked changes and comments without Word: read, redline, accept/reje
 
 #### EML Toolkit
 
-Process .eml email exports — reconstruct a thread from loose .eml files, render the chain to a single PDF with correct right-to-left handling for Hebrew and Arabic, extract attachments, export Markdown, redact before sharing, and build numbered evidence bundles.
+The one email plugin: turn .eml exports into threaded PDFs (correct right-to-left Hebrew/Arabic), Markdown, extracted attachments, redacted copies and evidence bundles, and batch outbound mail so chosen recipients get one consolidated digest on a schedule, with an urgent override.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Eml-Toolkit)
 
 ```
-/plugin install eml-toolkit@danielrosehill
+/plugin install email-toolkit@danielrosehill
 ```
 
 ---
@@ -202,7 +190,7 @@ SOP documents in Typst: scaffold Standard Operating Procedures, compile to print
 
 #### Technical Docs
 
-Technical documentation — READMEs, reference docs, changelogs, environment docs, with api-reference/code-docs/environment-docs/dev-notebook variants.
+Technical documentation workflow: README authoring, reference docs, changelogs, tech-stack capture, markdown conversion, fix-note archival, licensing, badges and human-AI attribution notes, with api-reference/code-docs/environment-docs/dev-notebook workspace variants.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Technical-Docs-Plugin)
 
@@ -238,7 +226,7 @@ Typst PDFs: docs, briefings, screenplays + your own private formats. Built-in te
 
 #### Useful User Manuals
 
-Product manuals cut to what you need: your language, no warranty boilerplate, or a one-task how-to PDF. Fetches the official PDF, trims pages, rewrites via OCR, and cites the original in every output; also turns photos of a foreign-language booklet into a simple English step-by-step manual.
+Product manuals cut to what you need: your language, no warranty boilerplate, a one-task how-to, a dead-simple step-by-step version with redrawn English diagrams, or a narrated audio manual with one track per task. Fetches the official PDF and cites it in every output.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Useful-User-Manuals)
 

@@ -1,6 +1,6 @@
 # QA & Agent Sessions
 
-6 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+3 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -40,42 +40,6 @@ Evaluate AI models for a real job, starting from start-eval: define the objectiv
 
 ```
 /plugin install ai-eval@danielrosehill
-```
-
----
-
-#### Claude PA
-
-Passive-aggressive PA system. Claude barks status updates over a speaker; if ignored, escalates across the house via Home Assistant or MQTT. Includes pre-recorded voice packs, RGB signal bulb, full-screen flash overlay, and a quiet-mode skill that translates natural-language pause/schedule requests.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-PA)
-
-```
-/plugin install passive-aggressive-pa@danielrosehill
-```
-
----
-
-#### Claude Rudder
-
-Collection of utilities to smoothen Claude Code UX: log/blocker capture, plugin/MCP primitives, repo and docs spawning, and the canonical user-data storage convention. (Context skills moved to Context-Mgmt, session-hopping skills to Claude-Hopper.)
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Rudder)
-
-```
-/plugin install rudder@danielrosehill
-```
-
----
-
-#### Multisession
-
-Run many Claude sessions: handover, layouts, crash restore, notify and remote machines. Start sessions, hand work over with a confirmed receipt, tile Konsole, restore after a crash, guard against losing windows, reach the user by desktop or phone, and work on other machines.
-
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Multisession)
-
-```
-/plugin install multisession@danielrosehill
 ```
 
 ---
