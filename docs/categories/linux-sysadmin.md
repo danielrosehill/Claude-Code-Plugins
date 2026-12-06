@@ -228,7 +228,7 @@ Claude Code skills for taming Pipewire/Wireplumber audio on Linux — manage def
 
 Cloud storage admin as agent skills. First part, rclone: check and install it, add, list, edit and delete remotes, add, list, edit and remove mounts (systemd user units), back up and migrate the config, and look up the official rclone docs for any backend, command or flag.
 
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Rclone-Manager)
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Cloud-Storage-Tools-Plugin)
 
 ```
 /plugin install cloud-storage-tools@danielrosehill

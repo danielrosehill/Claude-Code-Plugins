@@ -84,7 +84,7 @@ Word .docx tracked changes and comments without Word: read, redline, accept/reje
 
 The one email plugin: turn .eml exports into threaded PDFs (correct right-to-left Hebrew/Arabic), Markdown, extracted attachments, redacted copies and evidence bundles, and batch outbound mail so chosen recipients get one consolidated digest on a schedule, with an urgent override.
 
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Eml-Toolkit)
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Email-Toolkit-Plugin)
 
 ```
 /plugin install email-toolkit@danielrosehill

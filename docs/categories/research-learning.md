@@ -204,7 +204,7 @@ Check what people are actually saying about a topic, product, or provider by sea
 
 Professional development decisions run as structured, evidence-led workflows. First use case, spec-led certification: choose a professional certification specification-first rather than market-first. Intake writes dated profile files (subject, current position read from evidence, learning preferences, objectives, money and time); a weighted scorecard is derived from those alone and frozen before any credential is looked up; candidates are then scored against it with a source tier and confidence tag on every number, hard requirements excluding rather than scoring down. start-search, rerun-search and update-profile cover first runs, market re-sweeps and profile changes; create-workspace keeps each search in a private GitHub repo from the Spec-Led-Certification template. Emits a ranked comparison and a Typst PDF computed from the CSVs. All state lives in the working directory, never in an agent memory store.
 
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/spec-led-certification-plugin)
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Professional-Development-Plugin)
 
 ```
 /plugin install professional-development@danielrosehill
@@ -228,7 +228,7 @@ Spawn a new stack search workspace from the Claude-Stack-Research-Workspace temp
 
 Code education from real repositories: assesses the learner's profile, builds a teaching plan grounded in the repo, writes lessons and file-by-file analyses with code samples drawn from the source, supports interactive Q&A, and typesets any of it as a PDF via Typst.
 
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Teach-This-Repo-Plugin)
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Code-Education-Plugin)
 
 ```
 /plugin install code-education@danielrosehill

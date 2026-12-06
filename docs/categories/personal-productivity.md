@@ -48,7 +48,7 @@ Personal budgeting — log transactions, categorize, forecast, track goals, mont
 
 AI as judge: structured judgement and feedback on things you bring it, through defined lenses, scorecards and an LLM council. First use case, business ideas: VC review, TAM, B2B/B2C fit, assumptions, objections, hardware feasibility, dev specs, timelines and social impact, an LLM council (subagents or Karpathy clone), synthesis, and Typst PDF outputs for internal and public-facing docs.
 
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Business-Idea-Eval-Plugin)
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/AI-As-Judge-Plugin)
 
 ```
 /plugin install ai-as-judge@danielrosehill

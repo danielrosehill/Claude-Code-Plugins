@@ -681,7 +681,7 @@
       "displayName": "Teach This Repo",
       "source": {
         "source": "github",
-        "repo": "danielrosehill/Claude-Teach-This-Repo-Plugin"
+        "repo": "danielrosehill/Code-Education-Plugin"
       },
       "description": "Code education from real repositories: assesses the learner's profile, builds a teaching plan grounded in the repo, writes lessons and file-by-file analyses with code samples drawn from the source, supports interactive Q&A, and typesets any of it as a PDF via Typst.",
       "category": "Research & Learning",
@@ -1473,7 +1473,7 @@
       "displayName": "Business Idea Eval",
       "source": {
         "source": "github",
-        "repo": "danielrosehill/Claude-Business-Idea-Eval-Plugin"
+        "repo": "danielrosehill/AI-As-Judge-Plugin"
       },
       "description": "AI as judge: structured judgement and feedback on things you bring it, through defined lenses, scorecards and an LLM council. First use case, business ideas: VC review, TAM, B2B/B2C fit, assumptions, objections, hardware feasibility, dev specs, timelines and social impact, an LLM council (subagents or Karpathy clone), synthesis, and Typst PDF outputs for internal and public-facing docs.",
       "category": "Personal Productivity",
@@ -2366,7 +2366,7 @@
       "displayName": "Userscript Development",
       "source": {
         "source": "github",
-        "repo": "danielrosehill/Claude-Userscript-Development-Plugin"
+        "repo": "danielrosehill/User-Scripts-Plugin"
       },
       "description": "Develop, test, install and publish browser user scripts. Tampermonkey (and Greasemonkey/Violentmonkey-compatible) skills cover scaffolding, in-browser validation via Claude in Chrome, README generation and version bumping.",
       "category": "Repo Scaffolding & Retrofitting",
@@ -2517,7 +2517,7 @@
       "displayName": "Unofficial MCP Builder",
       "source": {
         "source": "github",
-        "repo": "danielrosehill/Unofficial-MCP-Builder-Plugin"
+        "repo": "danielrosehill/MCP-Development-Plugin"
       },
       "description": "MCP server development: build, maintain and test MCP servers. First track: unofficial servers for third-party APIs that don't ship one, generated from the vendor's docs, verified against the live API with the user's own key, kept in sync as the upstream drifts, smoke-tested against real operations and published to npm.",
       "category": "Repo Scaffolding & Retrofitting",
@@ -2675,7 +2675,7 @@
       "displayName": "Spec-Led Certification",
       "source": {
         "source": "github",
-        "repo": "danielrosehill/spec-led-certification-plugin"
+        "repo": "danielrosehill/Professional-Development-Plugin"
       },
       "description": "Professional development decisions run as structured, evidence-led workflows. First use case, spec-led certification: choose a professional certification specification-first rather than market-first. Intake writes dated profile files (subject, current position read from evidence, learning preferences, objectives, money and time); a weighted scorecard is derived from those alone and frozen before any credential is looked up; candidates are then scored against it with a source tier and confidence tag on every number, hard requirements excluding rather than scoring down. start-search, rerun-search and update-profile cover first runs, market re-sweeps and profile changes; create-workspace keeps each search in a private GitHub repo from the Spec-Led-Certification template. Emits a ranked comparison and a Typst PDF computed from the CSVs. All state lives in the working directory, never in an agent memory store.",
       "category": "Research & Learning",
@@ -2868,7 +2868,7 @@
       "displayName": "EML Toolkit",
       "source": {
         "source": "github",
-        "repo": "danielrosehill/Claude-Eml-Toolkit"
+        "repo": "danielrosehill/Email-Toolkit-Plugin"
       },
       "description": "The one email plugin: turn .eml exports into threaded PDFs (correct right-to-left Hebrew/Arabic), Markdown, extracted attachments, redacted copies and evidence bundles, and batch outbound mail so chosen recipients get one consolidated digest on a schedule, with an urgent override.",
       "category": "Documentation & Writing",
@@ -2896,7 +2896,7 @@
       "displayName": "Obfuscation Tools",
       "source": {
         "source": "github",
-        "repo": "danielrosehill/Obfuscation-Tools"
+        "repo": "danielrosehill/Privacy-Plugin"
       },
       "description": "Privacy tools for sharing real material without the real details. First part, obfuscation: swap identifying details in logs, bug reports and sensitive documents for plausible stand-ins at a chosen closeness.",
       "category": "Privacy & Security",
@@ -3195,7 +3195,7 @@
       "displayName": "Custom Model Planning",
       "source": {
         "source": "github",
-        "repo": "danielrosehill/Claude-Custom-Model-Planning-Plugin"
+        "repo": "danielrosehill/AI-Model-Development-Plugin"
       },
       "description": "The AI model development plugin: plan small custom models and fine-tunes (Hub check, research, spec), design schemas and run data annotation (Label Studio, private Hugging Face Spaces, in-session, batch or voice), then save training recipes in a private repo and run them on Modal, RunPod or local Unsloth, customised from user overlays that survive updates.",
       "category": "AI & Context",
@@ -3652,7 +3652,7 @@
       "displayName": "Rclone Manager",
       "source": {
         "source": "github",
-        "repo": "danielrosehill/Rclone-Manager"
+        "repo": "danielrosehill/Cloud-Storage-Tools-Plugin"
       },
       "description": "Cloud storage admin as agent skills. First part, rclone: check and install it, add, list, edit and delete remotes, add, list, edit and remove mounts (systemd user units), back up and migrate the config, and look up the official rclone docs for any backend, command or flag.",
       "category": "Linux Sysadmin",

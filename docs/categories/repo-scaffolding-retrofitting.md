@@ -132,7 +132,7 @@ Component-level review of a project's technology stack, not its code — records
 
 MCP server development: build, maintain and test MCP servers. First track: unofficial servers for third-party APIs that don't ship one, generated from the vendor's docs, verified against the live API with the user's own key, kept in sync as the upstream drifts, smoke-tested against real operations and published to npm.
 
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Unofficial-MCP-Builder-Plugin)
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/MCP-Development-Plugin)
 
 ```
 /plugin install mcp-development@danielrosehill
@@ -144,7 +144,7 @@ MCP server development: build, maintain and test MCP servers. First track: unoff
 
 Develop, test, install and publish browser user scripts. Tampermonkey (and Greasemonkey/Violentmonkey-compatible) skills cover scaffolding, in-browser validation via Claude in Chrome, README generation and version bumping.
 
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Userscript-Development-Plugin)
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/User-Scripts-Plugin)
 
 ```
 /plugin install user-scripts@danielrosehill

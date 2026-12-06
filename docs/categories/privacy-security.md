@@ -84,7 +84,7 @@ Trace an IoT device's cloud egress, document it, lock it down: IP cameras, OPNse
 
 Privacy tools for sharing real material without the real details. First part, obfuscation: swap identifying details in logs, bug reports and sensitive documents for plausible stand-ins at a chosen closeness.
 
-[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Obfuscation-Tools)
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Privacy-Plugin)
 
 ```
 /plugin install privacy@danielrosehill
