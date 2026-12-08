@@ -5008,8 +5008,8 @@
         "source": "github",
         "repo": "danielrosehill/VPN-Ops-Plugin"
       },
-      "description": "VPN egress proxies for agent tools and browsing: fail-closed WireGuard containers (Windscribe, any provider), one country or several in one container.",
-      "version": "1.1.0",
+      "description": "VPN and Tor egress proxies for agent tools and browsing: fail-closed WireGuard containers (Windscribe, any provider), several countries per container, plus Tor.",
+      "version": "1.2.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -5017,13 +5017,14 @@
       },
       "license": "MIT",
       "tags": [
-        "vpn",
-        "wireguard",
-        "windscribe",
-        "gluetun",
         "egress",
+        "gluetun",
         "opsec",
-        "osint"
+        "osint",
+        "tor",
+        "vpn",
+        "windscribe",
+        "wireguard"
       ],
       "displayName": "VPN Ops",
       "category": "Privacy & Security"

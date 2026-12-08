@@ -142,7 +142,7 @@ Host security for Ubuntu desktops and servers: ufw firewall (setup, status, scop
 
 #### VPN Ops
 
-VPN egress proxies for agent tools and browsing: fail-closed WireGuard containers (Windscribe, any provider), one country or several in one container.
+VPN and Tor egress proxies for agent tools and browsing: fail-closed WireGuard containers (Windscribe, any provider), several countries per container, plus Tor.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/VPN-Ops-Plugin)
 
