@@ -1,6 +1,6 @@
 # Plugin Categories
 
-206 plugins across 19 categories.
+207 plugins across 19 categories.
 
 | Category | Plugins |
 | --- | ---: |
@@ -11,7 +11,7 @@
 | [Research & Learning](research-learning.md) | 20 |
 | [Personal Productivity](personal-productivity.md) | 17 |
 | [Repo Scaffolding & Retrofitting](repo-scaffolding-retrofitting.md) | 13 |
-| [Privacy & Security](privacy-security.md) | 11 |
+| [Privacy & Security](privacy-security.md) | 12 |
 | [Regional](regional.md) | 10 |
 | [Data & Datasets](data-datasets.md) | 7 |
 | [Hardware & Maker](hardware-maker.md) | 7 |

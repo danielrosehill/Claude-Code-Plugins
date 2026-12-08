@@ -1,6 +1,6 @@
 # Privacy & Security
 
-11 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+12 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -136,6 +136,18 @@ Host security for Ubuntu desktops and servers: ufw firewall (setup, status, scop
 
 ```
 /plugin install ubuntu-security@danielrosehill
+```
+
+---
+
+#### VPN Ops
+
+VPN egress for agent tools: deploy a fail-closed WireGuard egress container (Windscribe, any provider) on a Docker host and route CLI sweeps through it.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/VPN-Ops-Plugin)
+
+```
+/plugin install vpn-ops@danielrosehill
 ```
 
 ---

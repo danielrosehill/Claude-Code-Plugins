@@ -6,6 +6,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Added — 2026-12-08
+
+- `vpn-ops` (Privacy & Security): fail-closed WireGuard egress container (Windscribe or any provider) for agent tools, with `create-egress` and `use-egress`.
+
 - 2026-12-06: listed versions synced with plugin.json for 23 plugins (marketplace-estate versions --apply).
 ### Changed — 2026-12-06
 
