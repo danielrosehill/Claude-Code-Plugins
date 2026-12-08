@@ -5008,8 +5008,8 @@
         "source": "github",
         "repo": "danielrosehill/VPN-Ops-Plugin"
       },
-      "description": "VPN egress for agent tools: deploy a fail-closed WireGuard egress container (Windscribe, any provider) on a Docker host and route CLI sweeps through it.",
-      "version": "1.0.0",
+      "description": "VPN egress proxies for agent tools and browsing: fail-closed WireGuard containers (Windscribe, any provider), one country or several in one container.",
+      "version": "1.1.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
