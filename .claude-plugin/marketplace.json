@@ -5028,6 +5028,31 @@
       ],
       "displayName": "VPN Ops",
       "category": "Privacy & Security"
+    },
+    {
+      "name": "media-context",
+      "displayName": "Media Context",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Media-Context"
+      },
+      "description": "Prepare photos, video and audio for AI analysis at the smallest viable size: token-budgeted image presets, contact sheets, frame picks, speech-ready audio.",
+      "category": "Media Editing",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "vision",
+        "images",
+        "contact-sheet",
+        "token-efficiency",
+        "video-frames",
+        "audio"
+      ]
     }
   ]
 }

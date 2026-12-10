@@ -6,6 +6,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Added — 2026-12-10
+
+- `media-context` (Media Editing): shrink photos, video and audio to the smallest size an AI still understands (token-budgeted image presets, contact sheets, frame picks via frame-extraction, speech-ready audio).
+
 ### Added — 2026-12-08
 
 - `vpn-ops` (Privacy & Security): fail-closed WireGuard egress container (Windscribe or any provider) for agent tools, with `create-egress` and `use-egress`.

@@ -24,7 +24,7 @@ A comprehensive marketplace of Claude Code plugins for developers, system admini
 
 ## Available Plugins
 
-**207 plugins across 19 categories.** Browse a category below, then install any plugin with:
+**208 plugins across 19 categories.** Browse a category below, then install any plugin with:
 
 ```bash
 /plugin install <plugin-name>@danielrosehill
@@ -33,7 +33,7 @@ A comprehensive marketplace of Claude Code plugins for developers, system admini
 | Category | Plugins | Contents |
 | --- | ---: | --- |
 | **[Linux Sysadmin](docs/categories/linux-sysadmin.md)** | 25 | `backup-planner`, `batch-optical-archivist`, `cloud-storage-tools`, `conda-manager`, `copyq-scripting`, `debugging`, `device-sync`, … (18 more) |
-| **[Media Editing](docs/categories/media-editing.md)** | 22 | `ai-video-producer`, `audio-production`, `audio-voice-id`, `avp-music-video`, `frame-extraction`, `gimp`, `google-photos`, … (15 more) |
+| **[Media Editing](docs/categories/media-editing.md)** | 23 | `ai-video-producer`, `audio-production`, `audio-voice-id`, `avp-music-video`, `frame-extraction`, `gimp`, `google-photos`, … (16 more) |
 | **[AI & Context](docs/categories/ai-context.md)** | 21 | `ai-engineering`, `ai-model-development`, `ai-model-research`, `ai-studio-builder`, `batch-inference`, `chatgpt-agent-builder`, … (15 more) |
 | **[Documentation & Writing](docs/categories/documentation-writing.md)** | 20 | `comparison-artifacts`, `content-writing`, `decision-flowcharts`, `dev-project-docs`, `document-to-markdown`, `docx-redline`, `email-toolkit`, … (13 more) |
 | **[Research & Learning](docs/categories/research-learning.md)** | 20 | `air-quality-toolkit`, `book-recs`, `code-education`, `geopol-sim`, `image-osint`, `israel-gis`, `israel-osint`, `jewish-texts-reference`, … (12 more) |

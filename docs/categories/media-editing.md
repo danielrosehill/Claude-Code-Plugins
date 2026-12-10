@@ -1,6 +1,6 @@
 # Media Editing
 
-22 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+23 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -124,6 +124,18 @@ Local text-to-speech: Kokoro, NeuTTS Air, Chatterbox. Installs to fit your hardw
 
 ```
 /plugin install local-tts@danielrosehill
+```
+
+---
+
+#### Media Context
+
+Prepare photos, video and audio for AI analysis at the smallest viable size: token-budgeted image presets, contact sheets, frame picks, speech-ready audio.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Media-Context)
+
+```
+/plugin install media-context@danielrosehill
 ```
 
 ---
