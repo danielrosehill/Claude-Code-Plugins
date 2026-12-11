@@ -332,7 +332,7 @@
       },
       "description": "Career planning — log roles, compare offers, track applications, salary benchmark, with planning/job-search/salary variants.",
       "category": "Staging",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",

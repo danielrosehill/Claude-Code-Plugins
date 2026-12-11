@@ -6,6 +6,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Changed — 2026-12-11
+
+- `career` 2.7.0: new `does-this-job-exist` skill (`/career:job-exists`): describe a job you imagine, find whether it exists, its names, where, pay, demand, skills and your fit, as a Typst PDF and/or MP3 brief.
+
 ### Added — 2026-12-10
 
 - `media-context` (Media Editing): shrink photos, video and audio to the smallest size an AI still understands (token-budgeted image presets, contact sheets, frame picks via frame-extraction, speech-ready audio).
