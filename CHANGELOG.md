@@ -6,6 +6,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Added — 2026-12-13
+
+- `israel-supermarket-benchmark` 1.0.0: benchmark Israeli supermarket prices. Find branches, fetch the Price Transparency Law feeds (Shufersal, Carrefour, Cerberus chains), crawl Self-Point online stores (Baladi) with kosher markings, build comparison tables, price a household basket, produce a PDF report, publish an HF dataset and explorer Space.
+
 ### Changed — 2026-12-11
 
 - `career` 2.7.0: new `does-this-job-exist` skill (`/career:job-exists`): describe a job you imagine, find whether it exists, its names, where, pay, demand, skills and your fit, as a Typst PDF and/or MP3 brief.

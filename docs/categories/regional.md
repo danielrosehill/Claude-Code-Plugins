@@ -1,6 +1,6 @@
 # Regional
 
-10 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+11 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -88,6 +88,18 @@ Israel Post (דואר ישראל) operations: send registered letters online (מ
 
 ```
 /plugin install israel-post@danielrosehill
+```
+
+---
+
+#### Israel Supermarket Benchmark
+
+Benchmark Israeli supermarket prices: fetch the price-transparency feeds per branch, add online stores, price a household basket, publish reports and datasets.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Israel-Supermarket-Benchmark)
+
+```
+/plugin install israel-supermarket-benchmark@danielrosehill
 ```
 
 ---

@@ -5053,6 +5053,32 @@
         "video-frames",
         "audio"
       ]
+    },
+    {
+      "name": "israel-supermarket-benchmark",
+      "displayName": "Israel Supermarket Benchmark",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Israel-Supermarket-Benchmark"
+      },
+      "description": "Benchmark Israeli supermarket prices: fetch the price-transparency feeds per branch, add online stores, price a household basket, publish reports and datasets.",
+      "category": "Regional",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "israel",
+        "supermarket",
+        "groceries",
+        "prices",
+        "cost-of-living",
+        "kosher",
+        "dataset"
+      ]
     }
   ]
 }
