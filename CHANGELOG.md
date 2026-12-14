@@ -6,6 +6,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Changed — 2026-12-14
+
+- `procurement-tools` 2.14.0: new `render-mockups` skill (render the want with fal.ai nano-banana, bilingual labels and dimensions, A4 PDF for suppliers, then reverse-search the render); `reverse-image-search` gains a from-a-render mode and the one-local-language-word trick for local shops.
+
 ### Added — 2026-12-13
 
 - `israel-supermarket-benchmark` 1.0.0: benchmark Israeli supermarket prices. Find branches, fetch the Price Transparency Law feeds (Shufersal, Carrefour, Cerberus chains), crawl Self-Point online stores (Baladi) with kosher markings, build comparison tables, price a household basket, produce a PDF report, publish an HF dataset and explorer Space.
