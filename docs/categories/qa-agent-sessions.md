@@ -1,6 +1,6 @@
 # QA & Agent Sessions
 
-3 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+4 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -40,6 +40,18 @@ Evaluate AI models for a real job, starting from start-eval: define the objectiv
 
 ```
 /plugin install ai-eval@danielrosehill
+```
+
+---
+
+#### Session Recap
+
+Recap your last day of Claude Code sessions as PDF or podcast. Gathers the last N hours of transcripts (subagents included) into a topic digest of what was asked, found, decided and left open, shapes a brief, then renders a PDF report and/or a TTS-safe two-host podcast script. Transcripts stay local; personal settings live in a user profile.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Session-Recap-Plugin)
+
+```
+/plugin install session-recap@danielrosehill
 ```
 
 ---

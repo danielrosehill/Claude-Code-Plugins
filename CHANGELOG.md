@@ -6,6 +6,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Added — 2026-12-14
+
+- `session-recap` 1.0.0 (QA & Agent Sessions): recap the last N hours of Claude Code transcripts as a topic digest, brief, PDF report and/or TTS-safe podcast script; user specifics in a profile.
+
 ### Changed — 2026-12-14
 
 - `procurement-tools` 2.14.0: new `render-mockups` skill (render the want with fal.ai nano-banana, bilingual labels and dimensions, A4 PDF for suppliers, then reverse-search the render); `reverse-image-search` gains a from-a-render mode and the one-local-language-word trick for local shops.

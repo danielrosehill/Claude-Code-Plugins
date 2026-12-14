@@ -24,7 +24,7 @@ A comprehensive marketplace of Claude Code plugins for developers, system admini
 
 ## Available Plugins
 
-**209 plugins across 19 categories.** Browse a category below, then install any plugin with:
+**210 plugins across 19 categories.** Browse a category below, then install any plugin with:
 
 ```bash
 /plugin install <plugin-name>@danielrosehill
@@ -46,10 +46,10 @@ A comprehensive marketplace of Claude Code plugins for developers, system admini
 | **[Marketing & Shopping](docs/categories/marketing-shopping.md)** | 7 | `aliexpress-shopper`, `amazon`, `bh-photo`, `freight-vol-calculator`, `pr-media-work`, `procurement-tools`, `shopping` |
 | **[Network & Smart Home](docs/categories/network-smart-home.md)** | 7 | `adb-ops`, `cf-domain-reg-ops`, `find-my-device`, `home-assistant-mgmt`, `home-audio`, `network-playbook`, `tasker-adb` |
 | **[Git & GitHub](docs/categories/git-github.md)** | 4 | `gist-writer`, `github-explorer`, `github-ops`, `start-here` |
+| **[QA & Agent Sessions](docs/categories/qa-agent-sessions.md)** | 4 | `agent-browsers`, `agent-deconfliction`, `ai-eval`, `session-recap` |
 | **[Data Discovery](docs/categories/data-discovery.md)** | 3 | `browser-data-capture`, `local-web-capture`, `site-skill-builder` |
 | **[Health](docs/categories/health.md)** | 3 | `family-systems-context`, `guava-health`, `spd-helper` |
 | **[Publishing & CMS](docs/categories/publishing-cms.md)** | 3 | `buttondown-mgmt`, `kdp-publishing`, `long-form-content` |
-| **[QA & Agent Sessions](docs/categories/qa-agent-sessions.md)** | 3 | `agent-browsers`, `agent-deconfliction`, `ai-eval` |
 | **[Staging](docs/categories/staging.md)** | 3 | `career`, `resource-list-builder`, `smart-home` |
 
 Full descriptions and per-plugin install commands live on each category page — see the [category index](docs/categories/README.md).

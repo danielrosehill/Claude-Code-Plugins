@@ -5079,6 +5079,31 @@
         "kosher",
         "dataset"
       ]
+    },
+    {
+      "name": "session-recap",
+      "displayName": "Session Recap",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Claude-Session-Recap-Plugin"
+      },
+      "description": "Recap your last day of Claude Code sessions as PDF or podcast. Gathers the last N hours of transcripts (subagents included) into a topic digest of what was asked, found, decided and left open, shapes a brief, then renders a PDF report and/or a TTS-safe two-host podcast script. Transcripts stay local; personal settings live in a user profile.",
+      "category": "QA & Agent Sessions",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "claude-code",
+        "transcripts",
+        "recap",
+        "digest",
+        "podcast",
+        "pdf"
+      ]
     }
   ]
 }
