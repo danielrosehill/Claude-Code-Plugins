@@ -5104,6 +5104,32 @@
         "podcast",
         "pdf"
       ]
+    },
+    {
+      "name": "brand-identity",
+      "displayName": "Brand Identity",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Brand-Identity-Plugin"
+      },
+      "description": "Logo ideas, fonts and colours, then a brand guidelines PDF. Generates 20 or so logo concepts on fal, sets the name in 20 to 30 Google Fonts, compares palettes, builds the font stack, exports square, transparent and 16:9 logo versions, and bundles it all into a shareable brand folder.",
+      "category": "Media Editing",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "brand",
+        "logo",
+        "typography",
+        "colour-palette",
+        "brand-guidelines",
+        "typst",
+        "fal"
+      ]
     }
   ]
 }

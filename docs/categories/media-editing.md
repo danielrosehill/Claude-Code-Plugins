@@ -1,6 +1,6 @@
 # Media Editing
 
-23 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+24 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -52,6 +52,18 @@ Audio → branded music video (avp): waveform, logo, karaoke. Install audio-visu
 
 ```
 /plugin install avp-music-video@danielrosehill
+```
+
+---
+
+#### Brand Identity
+
+Logo ideas, fonts and colours, then a brand guidelines PDF. Generates 20 or so logo concepts on fal, sets the name in 20 to 30 Google Fonts, compares palettes, builds the font stack, exports square, transparent and 16:9 logo versions, and bundles it all into a shareable brand folder.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Brand-Identity-Plugin)
+
+```
+/plugin install brand-identity@danielrosehill
 ```
 
 ---
