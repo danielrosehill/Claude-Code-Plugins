@@ -197,9 +197,9 @@
         "source": "github",
         "repo": "danielrosehill/Claude-Image-Production-Plugin"
       },
-      "description": "Image production — editing, format conversion, batch ops, and filesystem organisation by resolution, aspect ratio, orientation, format, EXIF time, camera, plus dedupe and metadata scrubbing.",
+      "description": "Image production — editing, format conversion, batch ops, and filesystem organisation by resolution, aspect ratio, orientation, format, EXIF time, camera, plus panorama stitching, dedupe and metadata scrubbing.",
       "category": "Media Editing",
-      "version": "2.5.0",
+      "version": "2.6.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",

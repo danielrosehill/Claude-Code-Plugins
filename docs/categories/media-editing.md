@@ -118,7 +118,7 @@ Identify and annotate hardware components from photos — circuit boards, mother
 
 #### Image Production
 
-Image production — editing, format conversion, batch ops, and filesystem organisation by resolution, aspect ratio, orientation, format, EXIF time, camera, plus dedupe and metadata scrubbing.
+Image production — editing, format conversion, batch ops, and filesystem organisation by resolution, aspect ratio, orientation, format, EXIF time, camera, plus panorama stitching, dedupe and metadata scrubbing.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Claude-Image-Production-Plugin)
 

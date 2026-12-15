@@ -10,6 +10,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 - `brand-identity` 1.0.0 (Media Editing): explore logos on fal, fonts and colours on numbered sheets, set a font stack, export logo versions, typeset a brand guidelines PDF and bundle a brand folder.
 
+### Changed — 2026-12-15
+
+- `image-production` 2.6.0: new `stitch-panorama` skill (join overlapping photos into one large printable panorama with Hugin and enblend on Modal).
+
 ### Added — 2026-12-14
 
 - `session-recap` 1.0.0 (QA & Agent Sessions): recap the last N hours of Claude Code transcripts as a topic digest, brief, PDF report and/or TTS-safe podcast script; user specifics in a profile.
