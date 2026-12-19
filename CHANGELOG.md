@@ -6,6 +6,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Added — 2026-12-19
+
+- `israel-restaurant-reservations` 0.1.0 (Regional): find and book restaurant tables in Israel. Skills `book-restaurant`, `ontopo`, `tabit`, `rest-co-il`, `setup`; stdlib availability script for Ontopo and Tabit.
+
 ### Changed — 2026-12-19
 
 - `israel-shopping` 1.18.0: 41 more vendors with tested search routes; dated delivery terms (free threshold, fee, lead time) on many vendors; new categories for catering equipment and bins, signs, trolleys, and electronic components.

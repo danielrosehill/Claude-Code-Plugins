@@ -1,6 +1,6 @@
 # Regional
 
-11 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+12 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -88,6 +88,18 @@ Israel Post (דואר ישראל) operations: send registered letters online (מ
 
 ```
 /plugin install israel-post@danielrosehill
+```
+
+---
+
+#### Israel Restaurant Reservations
+
+Book restaurants in Israel: Ontopo, Tabit and Rest searched together, options compared, booked after you confirm (הזמנת מקום במסעדה).
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Israel-Restaurant-Reservations)
+
+```
+/plugin install israel-restaurant-reservations@danielrosehill
 ```
 
 ---

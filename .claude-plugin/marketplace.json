@@ -5130,6 +5130,32 @@
         "typst",
         "fal"
       ]
+    },
+    {
+      "name": "israel-restaurant-reservations",
+      "displayName": "Israel Restaurant Reservations",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Israel-Restaurant-Reservations"
+      },
+      "description": "Book restaurants in Israel: Ontopo, Tabit and Rest searched together, options compared, booked after you confirm (הזמנת מקום במסעדה).",
+      "category": "Regional",
+      "version": "0.1.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "israel",
+        "restaurants",
+        "reservations",
+        "ontopo",
+        "tabit",
+        "kosher",
+        "hebrew"
+      ]
     }
   ]
 }
