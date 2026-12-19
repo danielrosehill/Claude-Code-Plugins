@@ -6,6 +6,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Changed — 2026-12-19
+
+- `israel-shopping` 1.18.0: 41 more vendors with tested search routes; dated delivery terms (free threshold, fee, lead time) on many vendors; new categories for catering equipment and bins, signs, trolleys, and electronic components.
+
 ### Added — 2026-12-15
 
 - `brand-identity` 1.0.0 (Media Editing): explore logos on fal, fonts and colours on numbered sheets, set a font stack, export logo versions, typeset a brand guidelines PDF and bundle a brand folder.
