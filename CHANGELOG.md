@@ -12,6 +12,7 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ### Changed — 2026-12-19
 
+- `israel-shopping` 1.19.0: 30 more vendors; new categories for storage and shelving, and packaging.
 - `israel-shopping` 1.18.0: 41 more vendors with tested search routes; dated delivery terms (free threshold, fee, lead time) on many vendors; new categories for catering equipment and bins, signs, trolleys, and electronic components.
 
 ### Added — 2026-12-15
