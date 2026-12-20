@@ -4399,7 +4399,7 @@
       },
       "description": "ImageMeter photos on Drive: find dimensions, export JSON/CSV, tidy sync folders.",
       "category": "Hardware & Maker",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",

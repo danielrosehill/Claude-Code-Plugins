@@ -70,7 +70,7 @@ Network speakers and multi-room audio across backends (Music Assistant, Lyrion/S
 
 #### Network Playbook
 
-Document a home network so it can be rebuilt after a move: scan and probe it, then keep a printable PDF playbook and an agent-readable JSON definition.
+Document a home network so it can be rebuilt after a move: scan and probe it, then keep a printable PDF playbook, an agent-readable JSON definition and an editable network diagram.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Network-Playbook)
 
