@@ -3878,9 +3878,9 @@
         "source": "github",
         "repo": "danielrosehill/Network-Playbook"
       },
-      "description": "Document a home network so it can be rebuilt after a move: scan and probe it, then keep a printable PDF playbook and an agent-readable JSON definition.",
+      "description": "Document a home network so it can be rebuilt after a move: scan and probe it, then keep a printable PDF playbook, an agent-readable JSON definition and an editable network diagram.",
       "category": "Network & Smart Home",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -4767,9 +4767,9 @@
         "source": "github",
         "repo": "danielrosehill/Skill-Packaging"
       },
-      "description": "Skill packaging: gather agent skills from other people's plugins and repos, or your own, into your own public or private plugin, with licence checks, attribution and provenance.",
+      "description": "Skill packaging: gather agent skills from other people's plugins and repos, or your own, into your own public or private plugin, or integrate open source software as a skill, with licence checks, attribution and provenance.",
       "category": "AI & Context",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
