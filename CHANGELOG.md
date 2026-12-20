@@ -8,6 +8,7 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ### Added — 2026-12-20
 
+- `ai-interaction-preferences` 0.1.0 (danielrosehill/AI-Interaction-Preference-Elicitation): choose between real AI replies in a blind form, get a system prompt, test it against the default. Skills `elicit-ai-style`, `write-system-prompt`, `test-system-prompt`.
 - `taste-elicitation` 0.1.0 (danielrosehill/Taste-Elicitation-Pattern): learn a user's taste from reactions to examples in a local HTML form, then write a preference document. Skills `elicit-taste`, `write-preferences`; recipes and a worked documentary example.
 
 ### Added — 2026-12-19

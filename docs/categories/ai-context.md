@@ -1,6 +1,6 @@
 # AI & Context
 
-22 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+23 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -16,6 +16,18 @@ Prompt engineering — craft, eval, catalog, version, search prompts, with libra
 
 ```
 /plugin install ai-engineering@danielrosehill
+```
+
+---
+
+#### AI Interaction Preferences
+
+Pick the better of two AI replies, get your own system prompt. Blind form tests length, tone, structure, pushback and more, writes a preference document and system prompt, then tests it against the default.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/AI-Interaction-Preference-Elicitation)
+
+```
+/plugin install ai-interaction-preferences@danielrosehill
 ```
 
 ---
@@ -262,7 +274,7 @@ Persona-recipe library for swapping Claude into themed personalities (Daredevil,
 
 #### Taste Elicitation
 
-Teach an agent your taste by reacting to examples in a form: 50 cards, one at a time, then it writes a preference document any agent can load. Films, books, courses, UI design, AI reply style.
+Teach an agent your taste by reacting to examples in a form: 50 cards, one at a time, then it writes a preference document any agent can load. Films, books, courses, UI design.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Taste-Elicitation-Pattern)
 
