@@ -6,6 +6,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Added — 2026-12-20
+
+- `taste-elicitation` 0.1.0 (danielrosehill/Taste-Elicitation-Pattern): learn a user's taste from reactions to examples in a local HTML form, then write a preference document. Skills `elicit-taste`, `write-preferences`; recipes and a worked documentary example.
+
 ### Added — 2026-12-19
 
 - `israel-restaurant-reservations` 0.1.0 (Regional): find and book restaurant tables in Israel. Skills `book-restaurant`, `ontopo`, `tabit`, `rest-co-il`, `setup`; stdlib availability script for Ontopo and Tabit.

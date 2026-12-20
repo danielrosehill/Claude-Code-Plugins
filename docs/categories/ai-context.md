@@ -1,6 +1,6 @@
 # AI & Context
 
-21 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+22 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -256,6 +256,18 @@ Persona-recipe library for swapping Claude into themed personalities (Daredevil,
 
 ```
 /plugin install style-switcher@danielrosehill
+```
+
+---
+
+#### Taste Elicitation
+
+Teach an agent your taste by reacting to examples in a form: 50 cards, one at a time, then it writes a preference document any agent can load. Films, books, courses, UI design, AI reply style.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Taste-Elicitation-Pattern)
+
+```
+/plugin install taste-elicitation@danielrosehill
 ```
 
 ---
