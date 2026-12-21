@@ -6,6 +6,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Added — 2026-12-21
+
+- `israel-shopping` 1.22.0: new skill `landed-unit-cost` (singles, packs, minimum orders and delivery compared per unit; `scripts/landed.py`).
+
 ### Added — 2026-12-20
 
 - `imagemeter` 1.3.0: new skill `where-are-my-measurements` (newest photos with Drive links, is the shared copy current, fill its gaps); `im.py recent` and `im.py sync`.
