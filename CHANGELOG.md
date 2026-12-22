@@ -6,6 +6,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Changed — 2026-12-22
+
+- `freight-vol-calculator` 1.3.0: standard Euro boxes and arkalit bins by name (`--box`), part-pallet quantities (`--fraction`).
+
 ### Added — 2026-12-21
 
 - `israel-shopping` 1.22.0: new skill `landed-unit-cost` (singles, packs, minimum orders and delivery compared per unit; `scripts/landed.py`).
