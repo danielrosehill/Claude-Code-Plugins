@@ -6,6 +6,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Added — 2026-12-23
+
+- `legal-reference-notes` 1.0.0: sourced legal notes in plain English (Israeli consumer and tenancy law) with skills to look up, write, check and contribute them.
+
 ### Changed — 2026-12-22
 
 - `freight-vol-calculator` 1.3.0: standard Euro boxes and arkalit bins by name (`--box`), part-pallet quantities (`--fraction`).

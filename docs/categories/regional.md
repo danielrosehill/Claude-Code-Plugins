@@ -1,6 +1,6 @@
 # Regional
 
-12 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+13 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -112,6 +112,18 @@ Benchmark Israeli supermarket prices: fetch the price-transparency feeds per bra
 
 ```
 /plugin install israel-supermarket-benchmark@danielrosehill
+```
+
+---
+
+#### Legal Reference Notes
+
+Plain-English legal reference notes with sources (Israeli consumer and tenancy law so far), and skills to look them up, research new ones, keep them current and contribute changes by pull request.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Legal-Reference-Notes)
+
+```
+/plugin install legal-reference-notes@danielrosehill
 ```
 
 ---

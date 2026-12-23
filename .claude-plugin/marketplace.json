@@ -5204,6 +5204,30 @@
         "tone",
         "response-style"
       ]
+    },
+    {
+      "name": "legal-reference-notes",
+      "displayName": "Legal Reference Notes",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Legal-Reference-Notes"
+      },
+      "description": "Plain-English legal reference notes with sources (Israeli consumer and tenancy law so far), and skills to look them up, research new ones, keep them current and contribute changes by pull request.",
+      "category": "Regional",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "law",
+        "legal",
+        "consumer-rights",
+        "tenancy",
+        "israel"
+      ]
     }
   ]
 }
