@@ -5228,6 +5228,31 @@
         "tenancy",
         "israel"
       ]
+    },
+    {
+      "name": "israel-standards",
+      "displayName": "Israel Standards",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Israel-Standards-Plugin"
+      },
+      "description": "Israeli standards (teken, ת\"י): binding or not, editions, amendments. Write English and Hebrew summaries, contribute them, load them into a knowledge store.",
+      "category": "Regional",
+      "version": "0.1.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "israel",
+        "standards",
+        "teken",
+        "sii",
+        "hebrew",
+        "compliance"
+      ]
     }
   ]
 }

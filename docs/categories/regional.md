@@ -1,6 +1,6 @@
 # Regional
 
-13 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+14 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -100,6 +100,18 @@ Book restaurants in Israel: Ontopo, Tabit and Rest searched together, options co
 
 ```
 /plugin install israel-restaurant-reservations@danielrosehill
+```
+
+---
+
+#### Israel Standards
+
+Israeli standards (teken, ת"י): binding or not, editions, amendments. Write English and Hebrew summaries, contribute them, load them into a knowledge store.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Israel-Standards-Plugin)
+
+```
+/plugin install israel-standards@danielrosehill
 ```
 
 ---

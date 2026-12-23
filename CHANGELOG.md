@@ -8,6 +8,7 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ### Added — 2026-12-23
 
+- `israel-standards` 0.1.0 (danielrosehill/Israel-Standards-Plugin): look up Israeli standards, write English and Hebrew summaries for the public Israel-Standards repo, contribute by PR and email, ingest into a knowledge store. Skills `find-standard`, `summarise-standard`, `contribute`, `ingest-standards`.
 - `legal-reference-notes` 1.0.0: sourced legal notes in plain English (Israeli consumer and tenancy law) with skills to look up, write, check and contribute them.
 
 ### Changed — 2026-12-22
