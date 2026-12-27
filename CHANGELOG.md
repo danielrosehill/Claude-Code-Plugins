@@ -12,7 +12,7 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ### Added — 2026-12-27
 
-- `pexels` 1.0.0 (danielrosehill/Pexels-Plugin): batch upload to Pexels from local files or Google Photos; create, edit, describe and organise collections, through a signed-in browser tab.
+- `pexels` 1.0.0 (danielrosehill/Pexels-Plugin): batch upload to Pexels from local files or Google Photos; create, edit, describe and organise collections, through a signed-in browser tab. 1.1.0 adds `merge-duplicate-collections`.
 
 ### Added — 2026-12-23
 
