@@ -1,6 +1,6 @@
 # Personal Productivity
 
-17 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+18 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -100,6 +100,18 @@ Companion plugin for the donetick-mcp server. Bundles the MCP and adds skills fo
 
 ```
 /plugin install donetick@danielrosehill
+```
+
+---
+
+#### Google Messages
+
+Read SMS, put pickup codes in your calendar, bin old texts and opt out of marketing SMS, through Google Messages for web.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Google-Messages-Plugin)
+
+```
+/plugin install google-messages@danielrosehill
 ```
 
 ---

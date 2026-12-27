@@ -8,6 +8,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ### Added — 2026-12-27
 
+- `google-messages` 0.1.0 (danielrosehill/Google-Messages-Plugin): SMS through Google Messages for web. Skills `read-messages`, `pickup-to-calendar`, `clean-up-messages`, `opt-out-marketing`.
+
+### Added — 2026-12-27
+
 - `pexels` 1.0.0 (danielrosehill/Pexels-Plugin): batch upload to Pexels from local files or Google Photos; create, edit, describe and organise collections, through a signed-in browser tab.
 
 ### Added — 2026-12-23

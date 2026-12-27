@@ -24,7 +24,7 @@ A comprehensive marketplace of Claude Code plugins for developers, system admini
 
 ## Available Plugins
 
-**217 plugins across 19 categories.** Browse a category below, then install any plugin with:
+**218 plugins across 19 categories.** Browse a category below, then install any plugin with:
 
 ```bash
 /plugin install <plugin-name>@danielrosehill
@@ -37,7 +37,7 @@ A comprehensive marketplace of Claude Code plugins for developers, system admini
 | **[AI & Context](docs/categories/ai-context.md)** | 23 | `ai-engineering`, `ai-interaction-preferences`, `ai-model-development`, `ai-model-research`, `ai-studio-builder`, `batch-inference`, … (17 more) |
 | **[Documentation & Writing](docs/categories/documentation-writing.md)** | 20 | `comparison-artifacts`, `content-writing`, `decision-flowcharts`, `dev-project-docs`, `document-to-markdown`, `docx-redline`, `email-toolkit`, … (13 more) |
 | **[Research & Learning](docs/categories/research-learning.md)** | 20 | `air-quality-toolkit`, `book-recs`, `code-education`, `geopol-sim`, `image-osint`, `israel-gis`, `israel-osint`, `jewish-texts-reference`, … (12 more) |
-| **[Personal Productivity](docs/categories/personal-productivity.md)** | 17 | `agent-exchange`, `ai-as-judge`, `brainstorm`, `budgeting`, `decision-evaluation-framework`, `declutter-genie`, `diary-planner`, `donetick`, … (9 more) |
+| **[Personal Productivity](docs/categories/personal-productivity.md)** | 18 | `agent-exchange`, `ai-as-judge`, `brainstorm`, `budgeting`, `decision-evaluation-framework`, `declutter-genie`, `diary-planner`, `donetick`, … (10 more) |
 | **[Regional](docs/categories/regional.md)** | 14 | `ikea-israel`, `israel-agent-skills`, `israel-foi`, `israel-gov-contact`, `israel-open-data`, `israel-opening-hours`, `israel-post`, … (7 more) |
 | **[Repo Scaffolding & Retrofitting](docs/categories/repo-scaffolding-retrofitting.md)** | 13 | `agent-ready-website`, `agentic-dev-workflows`, `dev-tools`, `favorite-plugins-installers`, `flow-control`, `kaizen`, `license-populator`, … (6 more) |
 | **[Privacy & Security](docs/categories/privacy-security.md)** | 12 | `dehashed`, `digital-evidence`, `gpg-ops`, `hardware-auth-keys`, `network-forensics`, `plugin-vault`, `privacy`, `pseudospam-filter`, … (4 more) |
