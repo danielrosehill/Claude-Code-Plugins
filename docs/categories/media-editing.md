@@ -1,6 +1,6 @@
 # Media Editing
 
-24 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+25 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -196,6 +196,18 @@ Manage OBS Studio on Linux: detect install type, enable obs-websocket, bundled o
 
 ```
 /plugin install obs-mgmt@danielrosehill
+```
+
+---
+
+#### Pexels
+
+Upload photos to Pexels and organise collections: batch upload from local files or Google Photos, create, edit, sort and describe collections.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Pexels-Plugin)
+
+```
+/plugin install pexels@danielrosehill
 ```
 
 ---

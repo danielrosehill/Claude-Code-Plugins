@@ -6,6 +6,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Added — 2026-12-27
+
+- `pexels` 1.0.0 (danielrosehill/Pexels-Plugin): batch upload to Pexels from local files or Google Photos; create, edit, describe and organise collections, through a signed-in browser tab.
+
 ### Added — 2026-12-23
 
 - `israel-standards` 0.1.0 (danielrosehill/Israel-Standards-Plugin): look up Israeli standards, write English and Hebrew summaries for the public Israel-Standards repo, contribute by PR and email, ingest into a knowledge store. Skills `find-standard`, `summarise-standard`, `contribute`, `ingest-standards`.
