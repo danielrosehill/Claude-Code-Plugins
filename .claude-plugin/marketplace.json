@@ -5262,7 +5262,7 @@
         "repo": "danielrosehill/Pexels-Plugin"
       },
       "description": "Upload photos to Pexels and organise collections: batch upload from local files or Google Photos, create, edit, sort and describe collections.",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -5287,7 +5287,7 @@
       },
       "description": "Read SMS, put pickup codes in your calendar, bin old texts and opt out of marketing SMS, through Google Messages for web.",
       "category": "Personal Productivity",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
