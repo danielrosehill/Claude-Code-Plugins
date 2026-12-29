@@ -5301,6 +5301,30 @@
         "calendar",
         "unsubscribe"
       ]
+    },
+    {
+      "name": "small-hardware-procurement",
+      "displayName": "Small Hardware Procurement",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Small-Hardware-Procurement"
+      },
+      "description": "Find gaps in screws, nuts and anchors; print a buy list. Turns needs into exact fasteners, plans covering orders by thread, head and length, estimates drawer levels from photos, and writes stock levels back to your inventory.",
+      "category": "Hardware & Maker",
+      "version": "0.1.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "fasteners",
+        "hardware",
+        "procurement",
+        "inventory",
+        "diy"
+      ]
     }
   ]
 }

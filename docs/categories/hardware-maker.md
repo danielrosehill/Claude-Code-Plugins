@@ -1,6 +1,6 @@
 # Hardware & Maker
 
-7 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+8 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -88,6 +88,18 @@ Read OBD-II data from an ELM327-class adapter, normalise it to JSON, and use it 
 
 ```
 /plugin install obd-diagnostics@danielrosehill
+```
+
+---
+
+#### Small Hardware Procurement
+
+Find gaps in screws, nuts and anchors; print a buy list. Turns needs into exact fasteners, plans covering orders by thread, head and length, estimates drawer levels from photos, and writes stock levels back to your inventory.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Small-Hardware-Procurement)
+
+```
+/plugin install small-hardware-procurement@danielrosehill
 ```
 
 ---

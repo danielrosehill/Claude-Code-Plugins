@@ -6,6 +6,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Added — 2026-12-29
+
+- `small-hardware-procurement` 0.1.0 (danielrosehill/Small-Hardware-Procurement): buying and stocking fasteners and small parts. Skills `setup`, `gap-check`, `needs-to-parts`, `stock-up-order`, `photo-stock-check`, `update-stock-levels`, `buy-list`.
+
 ### Added — 2026-12-27
 
 - `google-messages` 0.2.0: new skill `opt-out-hebrew` (texts הסר to each Israeli sender's removal number).

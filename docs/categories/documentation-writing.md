@@ -226,7 +226,7 @@ Typst PDFs: docs, briefings, screenplays + your own private formats. Built-in te
 
 #### Useful User Manuals
 
-Product manuals cut to what you need: your language, no warranty boilerplate, a one-task how-to, a dead-simple step-by-step version with redrawn English diagrams, or a narrated audio manual with one track per task. Fetches the official PDF and cites it in every output.
+Product manuals cut to what you need: your language, no warranty boilerplate, a quick start, a summary, a one-task how-to, several documents combined into one PDF, a manual written from the product page when none exists, a dead-simple step-by-step version with redrawn English diagrams, or a narrated audio manual with one track per task. Fetches the official PDF and cites it in every output.
 
 [![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Useful-User-Manuals)
 

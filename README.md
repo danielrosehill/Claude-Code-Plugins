@@ -24,7 +24,7 @@ A comprehensive marketplace of Claude Code plugins for developers, system admini
 
 ## Available Plugins
 
-**218 plugins across 19 categories.** Browse a category below, then install any plugin with:
+**219 plugins across 19 categories.** Browse a category below, then install any plugin with:
 
 ```bash
 /plugin install <plugin-name>@danielrosehill
@@ -41,8 +41,8 @@ A comprehensive marketplace of Claude Code plugins for developers, system admini
 | **[Regional](docs/categories/regional.md)** | 14 | `ikea-israel`, `israel-agent-skills`, `israel-foi`, `israel-gov-contact`, `israel-open-data`, `israel-opening-hours`, `israel-post`, … (7 more) |
 | **[Repo Scaffolding & Retrofitting](docs/categories/repo-scaffolding-retrofitting.md)** | 13 | `agent-ready-website`, `agentic-dev-workflows`, `dev-tools`, `favorite-plugins-installers`, `flow-control`, `kaizen`, `license-populator`, … (6 more) |
 | **[Privacy & Security](docs/categories/privacy-security.md)** | 12 | `dehashed`, `digital-evidence`, `gpg-ops`, `hardware-auth-keys`, `network-forensics`, `plugin-vault`, `privacy`, `pseudospam-filter`, … (4 more) |
+| **[Hardware & Maker](docs/categories/hardware-maker.md)** | 8 | `bios-tuning`, `hardware-spec-assembly`, `imagemeter`, `label-printer`, `macro-deck`, `nfc-ops`, `obd-diagnostics`, `small-hardware-procurement` |
 | **[Data & Datasets](docs/categories/data-datasets.md)** | 7 | `data-transformations`, `data-utils`, `data-visualisation-and-publishing`, `hf-publisher-tools`, `synthetic-data`, `taxonomy-creation`, `text-corpus-analysis` |
-| **[Hardware & Maker](docs/categories/hardware-maker.md)** | 7 | `bios-tuning`, `hardware-spec-assembly`, `imagemeter`, `label-printer`, `macro-deck`, `nfc-ops`, `obd-diagnostics` |
 | **[Marketing & Shopping](docs/categories/marketing-shopping.md)** | 7 | `aliexpress-shopper`, `amazon`, `bh-photo`, `freight-vol-calculator`, `pr-media-work`, `procurement-tools`, `shopping` |
 | **[Network & Smart Home](docs/categories/network-smart-home.md)** | 7 | `adb-ops`, `cf-domain-reg-ops`, `find-my-device`, `home-assistant-mgmt`, `home-audio`, `network-playbook`, `tasker-adb` |
 | **[Git & GitHub](docs/categories/git-github.md)** | 4 | `gist-writer`, `github-explorer`, `github-ops`, `start-here` |
