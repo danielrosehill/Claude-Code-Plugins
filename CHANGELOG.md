@@ -6,6 +6,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Added — 2026-12-30
+
+- `google-maps-lists` 1.0.0 (danielrosehill/Google-Maps-Lists-Plugin): manage Google Maps saved lists through the user's own Chrome. Skills `setup`, `show-lists`, `back-up-lists`, `add-places`, `edit-list`, `merge-lists`, `clean-up-lists`.
+
 ### Added — 2026-12-29
 
 - `small-hardware-procurement` 0.1.0 (danielrosehill/Small-Hardware-Procurement): buying and stocking fasteners and small parts. Skills `setup`, `gap-check`, `needs-to-parts`, `stock-up-order`, `photo-stock-check`, `update-stock-levels`, `buy-list`.

@@ -1,6 +1,6 @@
 # Personal Productivity
 
-18 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+19 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -100,6 +100,18 @@ Companion plugin for the donetick-mcp server. Bundles the MCP and adds skills fo
 
 ```
 /plugin install donetick@danielrosehill
+```
+
+---
+
+#### Google Maps Lists
+
+Manage your Google Maps saved lists: see them all, back them up, add places in bulk, merge, rename and clean up. Works through your own signed-in Chrome, because Google has no public API for saved lists.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Google-Maps-Lists-Plugin)
+
+```
+/plugin install google-maps-lists@danielrosehill
 ```
 
 ---
