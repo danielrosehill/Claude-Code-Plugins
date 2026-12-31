@@ -1,6 +1,6 @@
 # Media Editing
 
-27 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+28 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -244,6 +244,18 @@ Linux screenshots from the CLI: capture, annotate, OCR, scan for PII and secrets
 
 ```
 /plugin install screenshotting@danielrosehill
+```
+
+---
+
+#### Symbol Engraving
+
+Print true-size A4 guides for engraving ISO and IEC symbols by hand with a rotary tool: numbered cutter strokes laid over the symbol for your groove width. Ships rubbish, inbound, outbound, cross-sort and restock.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Symbol-Engraving)
+
+```
+/plugin install symbol-engraving@danielrosehill
 ```
 
 ---

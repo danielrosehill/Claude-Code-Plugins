@@ -13,6 +13,7 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ### Added — 2026-12-31
 
+- `symbol-engraving` 1.0.0 (danielrosehill/Symbol-Engraving): true-size A4 stroke guides for engraving ISO and IEC symbols by hand. Skills `engraving-guide`, `add-symbol`.
 - `qr-redaction` 1.0.0 (danielrosehill/QR-Redaction-Pipeline): blur QR codes and barcodes in a batch of photos, then re-scan to prove none still reads.
 - `custom-signage` 1.0.0 (danielrosehill/Custom-Signage): design, proof and order signs and stickers, English and Hebrew. Skills `install-sign-fonts`, `design-sign`, `design-bilingual-sign`, `proof-sign`, `find-sign-vendor`, `send-sign-artwork`, `check-vendor-proof`.
 

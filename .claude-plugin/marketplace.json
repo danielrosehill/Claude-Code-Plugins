@@ -5399,6 +5399,31 @@
         "photos"
       ],
       "category": "Media Editing"
+    },
+    {
+      "name": "symbol-engraving",
+      "displayName": "Symbol Engraving",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Symbol-Engraving"
+      },
+      "description": "Print true-size A4 guides for engraving ISO and IEC symbols by hand with a rotary tool: numbered cutter strokes laid over the symbol for your groove width. Ships rubbish, inbound, outbound, cross-sort and restock.",
+      "category": "Media Editing",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "engraving",
+        "rotary-tool",
+        "iso-symbols",
+        "pictograms",
+        "stencil",
+        "warehouse"
+      ]
     }
   ]
 }

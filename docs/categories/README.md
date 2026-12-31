@@ -1,10 +1,10 @@
 # Plugin Categories
 
-222 plugins across 19 categories.
+223 plugins across 19 categories.
 
 | Category | Plugins |
 | --- | ---: |
-| [Media Editing](media-editing.md) | 27 |
+| [Media Editing](media-editing.md) | 28 |
 | [Linux Sysadmin](linux-sysadmin.md) | 25 |
 | [AI & Context](ai-context.md) | 23 |
 | [Documentation & Writing](documentation-writing.md) | 20 |
