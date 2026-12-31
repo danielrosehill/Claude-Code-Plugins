@@ -1,6 +1,6 @@
 # Media Editing
 
-25 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+26 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -64,6 +64,18 @@ Logo ideas, fonts and colours, then a brand guidelines PDF. Generates 20 or so l
 
 ```
 /plugin install brand-identity@danielrosehill
+```
+
+---
+
+#### Custom Signage
+
+Design, proof and order custom signs and stickers. English, Hebrew and bilingual layouts, open-source sign fonts, safety colours and fluorescent stock, numbered proofs with an approval lock, vendor search and artwork hand-off for AliExpress or any sign maker.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/Custom-Signage)
+
+```
+/plugin install custom-signage@danielrosehill
 ```
 
 ---

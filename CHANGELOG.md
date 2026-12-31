@@ -6,6 +6,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Added — 2026-12-31
+
+- `custom-signage` 1.0.0 (danielrosehill/Custom-Signage): design, proof and order signs and stickers, English and Hebrew. Skills `install-sign-fonts`, `design-sign`, `design-bilingual-sign`, `proof-sign`, `find-sign-vendor`, `send-sign-artwork`, `check-vendor-proof`.
+
 ### Added — 2026-12-30
 
 - `google-maps-lists` 1.0.0 (danielrosehill/Google-Maps-Lists-Plugin): manage Google Maps saved lists through the user's own Chrome. Skills `setup`, `show-lists`, `back-up-lists`, `add-places`, `edit-list`, `merge-lists`, `clean-up-lists`.
