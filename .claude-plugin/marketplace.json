@@ -3134,7 +3134,7 @@
       },
       "description": "Browser-driven AliExpress shopping assistant for Claude in Chrome. Bundles userscripts (Find Similar, Hide Combo Deals) and skills/commands that drive aliexpress.com directly in the user's browser session — search, read current listing, compare open tabs, apply filters, hide bundles, and find similar items. Scope is global aliexpress.com (any locale/currency) and visual/interactive shopping, not headless scraping or programmatic API flows.",
       "category": "Marketing & Shopping",
-      "version": "0.4.0",
+      "version": "0.7.0",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
@@ -5359,7 +5359,7 @@
       },
       "description": "Design, proof and order custom signs and stickers. English, Hebrew and bilingual layouts, open-source sign fonts, safety colours and fluorescent stock, numbered proofs with an approval lock, vendor search and artwork hand-off for AliExpress or any sign maker.",
       "category": "Media Editing",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Daniel Rosehill",
         "email": "public@danielrosehill.com",
