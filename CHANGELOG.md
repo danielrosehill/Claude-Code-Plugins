@@ -8,6 +8,7 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ### Changed — 2026-12-31
 
+- `useful-user-manuals` 0.4.0 to 0.5.0: new skill `assembly-guide` (illustrated assembly instructions for products that came with none).
 - `israel-shopping` 1.22.0 to 1.27.0: new skill `brandtools-order` (sign-in, club prices, UPS pickup point, up to payment); also picks up `ksp-cart`, `bug-branch-stock`, `new-vendor-check` and `search-and-improve`.
 
 ### Added — 2026-12-31
