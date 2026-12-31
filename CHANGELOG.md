@@ -8,6 +8,7 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ### Changed — 2026-12-31
 
+- `aliexpress-shopper` 0.7.0 to 0.8.0: new skills `cancel-order` and `manage-open-order` (when to hold the cart open and when to close it).
 - `useful-user-manuals` 0.4.0 to 0.5.0: new skill `assembly-guide` (illustrated assembly instructions for products that came with none).
 - `israel-shopping` 1.22.0 to 1.27.0: new skill `brandtools-order` (sign-in, club prices, UPS pickup point, up to payment); also picks up `ksp-cart`, `bug-branch-stock`, `new-vendor-check` and `search-and-improve`.
 
