@@ -5375,6 +5375,30 @@
         "rtl",
         "aliexpress"
       ]
+    },
+    {
+      "name": "qr-redaction",
+      "displayName": "QR Redaction",
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/QR-Redaction-Pipeline"
+      },
+      "description": "Blur QR codes and barcodes in a batch of photos, then re-scan the results to prove none still reads. Runs on a Modal GPU.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Rosehill",
+        "email": "public@danielrosehill.com",
+        "url": "https://danielrosehill.com"
+      },
+      "license": "MIT",
+      "tags": [
+        "qr-code",
+        "barcode",
+        "redaction",
+        "privacy",
+        "photos"
+      ],
+      "category": "Media Editing"
     }
   ]
 }

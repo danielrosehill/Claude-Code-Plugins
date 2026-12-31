@@ -1,6 +1,6 @@
 # Media Editing
 
-26 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
+27 plugins in this category. [All categories](README.md) · [Marketplace root](../../README.md)
 
 ```bash
 /plugin marketplace add https://github.com/danielrosehill/Claude-Code-Plugins
@@ -220,6 +220,18 @@ Upload photos to Pexels and organise collections: batch upload from local files 
 
 ```
 /plugin install pexels@danielrosehill
+```
+
+---
+
+#### QR Redaction
+
+Blur QR codes and barcodes in a batch of photos, then re-scan the results to prove none still reads. Runs on a Modal GPU.
+
+[![Repo](https://img.shields.io/badge/View-Repo-blue?logo=github)](https://github.com/danielrosehill/QR-Redaction-Pipeline)
+
+```
+/plugin install qr-redaction@danielrosehill
 ```
 
 ---
