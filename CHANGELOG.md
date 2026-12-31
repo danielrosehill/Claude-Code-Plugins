@@ -6,6 +6,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Changed — 2026-12-31
+
+- `israel-shopping` 1.22.0 to 1.27.0: new skill `brandtools-order` (sign-in, club prices, UPS pickup point, up to payment); also picks up `ksp-cart`, `bug-branch-stock`, `new-vendor-check` and `search-and-improve`.
+
 ### Added — 2026-12-31
 
 - `qr-redaction` 1.0.0 (danielrosehill/QR-Redaction-Pipeline): blur QR codes and barcodes in a batch of photos, then re-scan to prove none still reads.
