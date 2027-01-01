@@ -6,6 +6,10 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ## Unreleased
 
+### Changed — 2027-01-01
+
+- `aliexpress-shopper` 0.8.0 to 0.9.0: new skill `close-daily-order` (stage items in the cart, one order at a daily cutoff, filled by priority under the VAT line).
+
 ### Changed — 2026-12-31
 
 - `aliexpress-shopper` 0.7.0 to 0.8.0: new skills `cancel-order` and `manage-open-order` (when to hold the cart open and when to close it).
