@@ -8,6 +8,7 @@ A record of how the `danielrosehill` Claude Code plugin marketplace has evolved 
 
 ### Changed — 2027-01-01
 
+- `aliexpress-shopper` 0.10.0 to 0.11.0: new skill `check-seller-messages`.
 - `aliexpress-shopper` 0.9.0 to 0.10.0: new skills `stage-item` and `was-it-ordered`; rest days and last order date in the daily cutoff.
 - `israel-shopping` 1.28.0 to 1.29.0: new skill `better-way`.
 - `aliexpress-shopper` 0.8.0 to 0.9.0: new skill `close-daily-order` (stage items in the cart, one order at a daily cutoff, filled by priority under the VAT line).
